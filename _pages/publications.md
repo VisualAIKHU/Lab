@@ -228,6 +228,7 @@ nav: false
             <p class="description">AAAI Conference on Artificial Intelligence (AAAI), 2026</p>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2511.22906"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://visualaikhu.github.io/SRF/"><i class="bi bi-globe2"></i> Project</a>
               <span class="badge-oral">Oral</span>
             </div>
           </div>
