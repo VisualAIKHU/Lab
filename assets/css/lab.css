@@ -1265,43 +1265,52 @@ img { max-width: 100%; }
 /* Research summary box */
 
 /* ─── Publications Section ─────────────────────────────── */
+.publication .publication-filters,
+.publication .pub-container {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .publication .publication-filters {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 48px;
+  gap: 10px;
+  margin-top: 0;
+  margin-bottom: 18px;
   padding: 0;
   list-style: none;
 }
 
-@media (max-width: 768px) {
-  .publication .publication-filters { gap: 8px; margin-bottom: 32px; }
-}
-
 .publication .publication-filters li {
-  padding: 10px 22px;
+  flex: 1 1 0;
+  padding: 13px 10px;
+  text-align: center;
+  font-family: var(--heading-font);
   font-size: 14px;
-  font-weight: 500;
-  border-radius: 8px;
+  font-weight: 700;
+  line-height: 1.3;
+  border-radius: 6px;
   cursor: pointer;
-  transition: all 0.2s ease;
-  background-color: var(--surface-color);
-  color: var(--default-color);
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  background-color: color-mix(in srgb, var(--accent-color), transparent 84%);
+  color: var(--accent-color);
   user-select: none;
 }
 
 .publication .publication-filters li:hover {
-  border-color: var(--accent-color);
-  color: var(--accent-color);
+  background-color: color-mix(in srgb, var(--accent-color), transparent 72%);
 }
 
 .publication .publication-filters li.filter-active {
   background-color: var(--accent-color);
   color: #fff;
-  border-color: var(--accent-color);
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+@media (max-width: 768px) {
+  .publication .publication-filters { gap: 8px; }
+  .publication .publication-filters { flex-wrap: nowrap; }
+  .publication .publication-filters li { font-size: 12.5px; padding: 10px 6px; display: flex; align-items: center; justify-content: center; }
 }
 
 /* Year Divider */
@@ -1310,24 +1319,24 @@ img { max-width: 100%; }
   align-items: center;
   justify-content: center;
   gap: 16px;
-  margin: 36px 0 20px;
+  margin: 30px 0 14px;
 }
 
 .pub-year-divider:first-child {
-  margin-top: 8px;
+  margin-top: 4px;
 }
 
 .pub-year-divider::before,
 .pub-year-divider::after {
   content: '';
   flex: 1;
-  height: 2px;
+  height: 1px;
   background: color-mix(in srgb, var(--default-color), transparent 80%);
 }
 
 .pub-year-divider span {
   font-family: var(--heading-font);
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 700;
   color: var(--accent-color);
   letter-spacing: 0.08em;
@@ -1336,35 +1345,34 @@ img { max-width: 100%; }
 
 /* Card */
 .publication .publication-item {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .publication .publication-card {
-  background-color: var(--surface-color);
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
-  transition: all 0.2s ease;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.14);
+  transition: box-shadow 0.2s ease;
   display: flex;
   flex-direction: row;
-  min-height: 160px;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 26px;
 }
 
 .publication .publication-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-color), transparent 70%), 0 10px 28px rgba(0,0,0,0.12);
-  border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
 }
 
 /* Left thumbnail */
 .publication .card-image {
-  flex: 0 0 330px;
-  min-height: 180px;
+  flex: 0 0 220px;
+  align-self: stretch;
+  min-height: 130px;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg,
-    color-mix(in srgb, var(--accent-color), transparent 82%),
-    color-mix(in srgb, var(--surface-color), var(--background-color) 40%));
+  border-radius: 6px;
+  background: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1376,62 +1384,56 @@ img { max-width: 100%; }
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.publication .publication-card:hover .card-image img,
-.publication .publication-card:hover .card-image video {
-  transform: scale(1.05);
+  object-fit: contain;
 }
 
 /* Hover overlay */
 .publication .card-image .overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg,
-    color-mix(in srgb, var(--accent-color), transparent 15%),
-    color-mix(in srgb, var(--accent-color), transparent 35%));
+  background: color-mix(in srgb, var(--accent-color), transparent 45%);
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
   visibility: hidden;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.25s ease;
 }
 
-.publication .publication-card:hover .card-image .overlay {
+.publication .card-image:hover .overlay {
   opacity: 1;
   visibility: visible;
 }
 
 .publication .card-image .overlay .icon-btn {
-  width: 52px;
-  height: 52px;
-  background-color: var(--surface-color);
+  width: 44px;
+  height: 44px;
+  background-color: #fff;
   color: var(--accent-color);
-  border-radius: 10px;
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 18px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
   pointer-events: none;
 }
 
 .publication .card-image .pub-placeholder {
+  align-self: stretch;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 1.5rem;
+  padding: 1rem;
   text-align: center;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
 }
 
 .publication .card-image .pub-placeholder .venue-abbr {
-  font-size: 2.2rem;
+  font-size: 1.9rem;
   font-weight: 800;
   color: var(--accent-color);
   letter-spacing: -0.02em;
@@ -1439,7 +1441,7 @@ img { max-width: 100%; }
 }
 
 .publication .card-image .pub-placeholder .venue-year {
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 500;
   color: color-mix(in srgb, var(--default-color), transparent 35%);
 }
@@ -1447,8 +1449,9 @@ img { max-width: 100%; }
 /* Tag on image */
 .publication .card-image .tag {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  top: 0;
+  right: 0;
+  z-index: 1;
   background-color: var(--accent-color);
   color: #fff;
   padding: 3px 10px;
@@ -1466,72 +1469,67 @@ img { max-width: 100%; }
 /* Right content */
 .publication .card-content {
   flex: 1;
-  padding: 18px 22px;
-  display: flex;
-  flex-direction: column;
   min-width: 0;
 }
 
 .publication .card-content .meta {
   display: flex;
-  align-items: center;
-  gap: 10px;
   margin-bottom: 8px;
-  flex-wrap: wrap;
 }
 
+/* The venue pill carries the emphasis; the category is covered by the filters */
 .publication .card-content .meta .category {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--accent-color);
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
+  display: none;
 }
 
 .publication .card-content .meta .year {
-  font-size: 13px;
-  font-weight: 500;
-  color: color-mix(in srgb, var(--default-color), transparent 45%);
+  font-family: var(--heading-font);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #fff;
+  background-color: var(--accent-color);
+  padding: 1px 15px;
+  border-radius: 999px;
 }
 
 .publication .card-content h3 {
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   font-weight: 700;
   color: var(--heading-color);
-  line-height: 1.4;
-  margin-bottom: 8px;
+  line-height: 1.3;
+  margin: 0 0 8px;
 }
 
 .publication .card-content p.author {
   font-size: 0.95rem;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
-  margin-bottom: 5px;
-  line-height: 1.5;
+  color: var(--default-color);
+  margin-bottom: 4px;
+  line-height: 1.45;
 }
 
 .publication .card-content p.description {
-  font-size: 0.92rem;
-  color: color-mix(in srgb, var(--default-color), transparent 42%);
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
   font-style: italic;
   margin-bottom: 0;
-  flex-grow: 1;
 }
 
 .publication .card-content .link {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
 .publication .card-content .link .btn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 500;
-  padding: 6px 14px;
-  border-radius: 6px;
+  padding: 4px 13px;
+  border-radius: 999px;
   text-decoration: none;
   transition: all 0.15s ease;
   cursor: pointer;
@@ -1547,14 +1545,13 @@ img { max-width: 100%; }
   background: color-mix(in srgb, var(--accent-color), transparent 92%);
   border-color: var(--accent-color);
   color: var(--accent-color);
-  transform: translateY(-2px);
 }
 
 .publication .card-content .link span {
   font-size: 11px;
   font-weight: 600;
-  padding: 5px 11px;
-  border-radius: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
   display: inline-flex;
   align-items: center;
 }
@@ -1578,8 +1575,9 @@ img { max-width: 100%; }
 }
 
 @media (max-width: 768px) {
-  .publication .publication-card { flex-direction: column; }
-  .publication .card-image { flex: none; width: 100%; min-height: 160px; }
+  .publication .publication-card { flex-direction: column; align-items: stretch; gap: 14px; padding: 16px; }
+  .publication .card-image { flex: none; width: 100%; height: 180px; }
+  .publication .card-content h3 { font-size: 1.08rem; }
 }
 
 /* ============================================================
