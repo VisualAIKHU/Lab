@@ -15,8 +15,8 @@ nav: false
   <div class="lab-container">
 
     <ul class="publication-filters">
-      <li data-filter="*" class="filter-active">All</li>
-      <li data-filter=".filter-international">International</li>
+      <li data-filter=".filter-intl-conf" class="filter-active">International Conference</li>
+      <li data-filter=".filter-intl-journal">International Journal</li>
       <li data-filter=".filter-domestic">Domestic</li>
     </ul>
 
@@ -26,7 +26,7 @@ nav: false
       <div class="pub-year-divider"><span>2026</span></div>
       <!-- ════════════ 2026 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-Different-Changes-Require-Different-Reasoning-Change-Type-Specialized-Experts-for-Robust-Change-Captioning.png' | relative_url }}" alt="Different Changes Require Different Reasoning: Change-Type-Specialized Experts for Robust Change Captioning" loading="lazy">
@@ -47,7 +47,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-PersonaDrive-Controllable-Trajectory-Prediction-with-Multi-Dimensional-Driving-Personas.png' | relative_url }}" alt="PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas" loading="lazy">
@@ -68,7 +68,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-Online-Versatile-Incremental-Learning.png' | relative_url }}" alt="Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time" loading="lazy">
@@ -88,7 +88,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026_IEEE_TIP.png' | relative_url }}" alt="Adverse Weather Removal via Dynamic Enhancement Diffusion with Weather-Adaptive Prompting" loading="lazy">
@@ -108,7 +108,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRGenerate-Analyze-and-Refine-Training-Free-Sound-Source-via-MLLM-Meta-Reasoning.png' | relative_url }}" alt="Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning" loading="lazy">
@@ -129,7 +129,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRMonoSAOD-Monocular-3D-Object-Detection-with-Sparsely-Annotated-Label.png' | relative_url }}" alt="MonoSAOD: Monocular 3D Object Detection with Sparsely Annotated Label" loading="lazy">
@@ -150,7 +150,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag highlight">Highlight</div>
@@ -172,7 +172,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRFrom-Adaptation-to-Generalization-Adaptive-Visual-Prompting-for-Medical-Image-Segmentation.png' | relative_url }}" alt="From Adaptation to Generalization: Adaptive Visual Prompting for Medical Image Segmentation" loading="lazy">
@@ -192,7 +192,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026ICASSP-Rationale-Guided-Learning-for-Multimodal-Emotion-Recognition.png' | relative_url }}" alt="Rationale-Guided Learning for Multimodal Emotion Recognition" loading="lazy">
@@ -212,7 +212,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag oral">Oral</div>
@@ -235,7 +235,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAILeveraging-Textual-Compositional-Reasoning-for-Robust-Change-Captioning.png' | relative_url }}" alt="Leveraging Textual Compositional Reasoning for Robust Change Captioning" loading="lazy">
@@ -256,7 +256,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAITask-Prototype-Based-Knowledge-Retrieval-for-Multi-Task-Learning-from-Partially-Annotated-Data.png' | relative_url }}" alt="Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data" loading="lazy">
@@ -276,7 +276,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAIDo-We-Need-Perfect-Data-Leveraging-Noise-for-Domain-Generalized-Segmentation.png' | relative_url }}" alt="Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation" loading="lazy">
@@ -296,7 +296,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -320,7 +320,7 @@ nav: false
       <div class="pub-year-divider"><span>2025</span></div>
       <!-- ════════════ 2025 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025CVPRObject-aware-Sound-Source-Localization-via-Audio-Visual-Scene-Understanding.png' | relative_url }}" alt="Object-aware Sound Source Localization via Audio-Visual Scene Understanding" loading="lazy">
@@ -340,7 +340,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025AAAIMultispectral-Pedestrian-Detection-with-Sparsely-Annotated-Label.png' | relative_url }}" alt="Multispectral Pedestrian Detection with Sparsely Annotated Label" loading="lazy">
@@ -361,7 +361,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025AAAIWatch-Video-Catch-Keyword-Context-aware-Keyword-Attention-for-Moment-Retrieval-and-Highlight-Detection.png' | relative_url }}" alt="Watch Video, Catch Keyword: Context-aware Keyword Attention for Moment Retrieval and Highlight Detection" loading="lazy">
@@ -382,7 +382,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026TMMSSMPD-Semi-Supervised-Learning-for-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="SSMPD: Semi-Supervised Learning for Multispectral Pedestrian Detection" loading="lazy">
@@ -402,7 +402,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025TNNLSEnabling-Visual-Object-Detection-with-Object-Sounds-via-Visual-Modality-Recalling-Memory.png' | relative_url }}" alt="Enabling Visual Object Detection with Object Sounds via Visual Modality Recalling Memory" loading="lazy">
@@ -422,7 +422,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025TCSVTSpatial-Mask-based-Adaptive-Robust-Training-for-Video-Object-Segmentation-with-Noisy-Labels.png' | relative_url }}" alt="Spatial Mask-based Adaptive Robust Training for Video Object Segmentation with Noisy Labels" loading="lazy">
@@ -442,7 +442,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -475,7 +475,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>Moment Retrieval and Highlight Detection Framework via Semantic Alignment of Phrases</h3>
             <p class="author"><b>YuEun Lee</b>, <b>Suyong Choi</b>, <b>Jung Uk Kim</b></p>
@@ -495,7 +495,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>Grounded VideoQA via Optimal Transport-based Fine-Grained</h3>
             <p class="author"><b>Soyeon Lee</b>, <b>YuEun Lee</b>, <b>Suyong Choi</b>, <b>Jung Uk Kim</b></p>
@@ -515,7 +515,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIMST 2025</span>
             </div>
             <h3>Vision Language Model Based Approach for Change Captioning</h3>
             <p class="author"><b>Jiyoung Park</b>, <b>Jung Uk Kim</b></p>
@@ -535,7 +535,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Journal</span>
-              <span class="year">2025</span>
+              <span class="year">Journal of KIISE 2025</span>
             </div>
             <h3>Mixed Sound Source Localization via Audio-Visual Information Fusion</h3>
             <p class="author"><b>YuEun Lee</b>, Sung Jin Um, <b>Jung Uk Kim</b></p>
@@ -555,7 +555,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Journal</span>
-              <span class="year">2025</span>
+              <span class="year">Journal of Broadcast Engineering 2025</span>
             </div>
             <h3>Video Moment Retrieval and Highlight Detection via Effective Fusion of Captions Generated by Vision-Language Models</h3>
             <p class="author"><b>YuEun Lee</b>, <b>Jung Uk Kim</b></p>
@@ -575,7 +575,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>The Necessity of Training Strategies for Monocular 3D Object Detection under Adverse Weather Conditions</h3>
             <p class="author"><b>Junyoung Jung</b>, <b>Seokwon Kim</b>, <b>Jung Uk Kim</b></p>
@@ -595,7 +595,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>A Semi-Supervised Learning Framework for Rain-Robust Multispectral Pedestrian Detection with Limited Labels</h3>
             <p class="author"><b>Chan Lee</b>, <b>Seungho Shin</b>, <b>Jung Uk Kim</b></p>
@@ -615,7 +615,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>Performance Evaluation and Analysis of Visual Information Removal in Dense Video Captioning</h3>
             <p class="author"><b>Soyeon Lee</b>, <b>Jung Uk Kim</b></p>
@@ -635,7 +635,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>Siamese Network-Based Knowledge Distillation Method for Domain-Robust Visual Question Answering</h3>
             <p class="author"><b>InJae Oh</b>, <b>Jung Uk Kim</b></p>
@@ -655,7 +655,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>Moment Retrieval and Highlight Detection via Keyword Extraction from Natural Language</h3>
             <p class="author"><b>Suyong Choi</b>, <b>YuEun Lee</b>, <b>Jung Uk Kim</b></p>
@@ -675,7 +675,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2025</span>
+              <span class="year">KIBME 2025</span>
             </div>
             <h3>A Real-time Free-Viewpoint Videos Streaming Model Robust to Fast-Moving Objects</h3>
             <p class="author"><b>Kanghyun Lee</b>, <b>Jung Uk Kim</b></p>
@@ -695,7 +695,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Journal</span>
-              <span class="year">2025</span>
+              <span class="year">Journal of KIISE 2025</span>
             </div>
             <h3>Hierarchical Semantic Prompt Design for Robust Open-Vocabulary Object Detection</h3>
             <p class="author"><b>Suyong Choi</b>, <b>Jung Uk Kim</b></p>
@@ -711,7 +711,7 @@ nav: false
       <div class="pub-year-divider"><span>2024</span></div>
       <!-- ════════════ 2024 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ECCVLearning-Trimodal-Relation-for-Audio-Visual-Question-Answering-with-Missing-Modality.png' | relative_url }}" alt="Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality" loading="lazy">
@@ -731,7 +731,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ECCVMonoWAD-Weather-Adaptive-Diffusion-Model-for-Robust-Monocular-3D-Object-Detection.png' | relative_url }}" alt="MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection" loading="lazy">
@@ -751,7 +751,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag oral">Oral</div>
@@ -772,7 +772,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024CVPRLearning-to-Visually-Localize-Sound-Sources-from-Mixtures-without-Prior-Source-Knowledge.png' | relative_url }}" alt="Learning to Visually Localize Sound Sources from Mixtures without Prior Source Knowledge" loading="lazy">
@@ -792,7 +792,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ICASSPEnhancing-Audio-Visual-Question-Answering-with-Missing-Modality-via-Trans-Modal-Associative-Learning.png' | relative_url }}" alt="Enhancing Audio-Visual Question Answering with Missing Modality via Trans-Modal Associative Learning" loading="lazy">
@@ -812,7 +812,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024IEEERobust-Airway-Generation-Labeling-with-Airway-Segmentation-for-Reliable-Airway-Assessment.png' | relative_url }}" alt="Robust Airway Generation Labeling with Airway Segmentation for Reliable Airway Assessment" loading="lazy">
@@ -842,7 +842,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KSC 2024</span>
             </div>
             <h3>Video Moment Retrieval and Highlight Detection Using Captions Generated by Multimodal Large Language Models</h3>
             <p class="author"><b>Dongjin Kim</b>, <b>Jung Uk Kim</b></p>
@@ -862,7 +862,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KCC 2024</span>
             </div>
             <h3>Study For Automatic Pedestrian Data Augmented Learning Technique For Robust Multispectral Pedestrian Detection</h3>
             <p class="author"><b>Chan Lee</b>, <b>Seungho Shin</b>, <b>Jung Uk Kim</b></p>
@@ -882,7 +882,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KCC 2024</span>
             </div>
             <h3>Robust Video Moment Retrieval and Highlight Detection with Using Large Vision-Language Model</h3>
             <p class="author">Sung Jin Um, <b>Jung Uk Kim</b></p>
@@ -902,7 +902,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Journal</span>
-              <span class="year">2024</span>
+              <span class="year">Journal of Broadcast Engineering 2024</span>
             </div>
             <h3>Robust 3D Object Detection Using 2D-Based Object Detection Information and Symmetry Knowledge</h3>
             <p class="author"><b>Youngmin Oh</b>, <b>Jung Uk Kim</b></p>
@@ -922,7 +922,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KIBME 2024</span>
             </div>
             <h3>Efficient Sampling Method for Repetitive Data for Label Data Selection In Multispectral Pedestrian Detection</h3>
             <p class="author"><b>Seungho Shin</b>, <b>Jung Uk Kim</b></p>
@@ -942,7 +942,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KIBME 2024</span>
             </div>
             <h3>Effective Change Captioning via Feature Map Restoration in Noisy Environments</h3>
             <p class="author"><b>Jiyoung Park</b>, <b>Kyu Ri Park</b>, <b>Jung Uk Kim</b></p>
@@ -962,7 +962,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2024</span>
+              <span class="year">KIMST 2024</span>
             </div>
             <h3>Handling Missing Modality Using Multimodal Relational Knowledge</h3>
             <p class="author"><b>Kyu Ri Park</b>, <b>Jung Uk Kim</b></p>
@@ -978,7 +978,7 @@ nav: false
       <div class="pub-year-divider"><span>2023</span></div>
       <!-- ════════════ 2023 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ACMMAudio-Visual-Spatial-Integration-and-Recursive-Attention-for-Robust-Sound-Source-Localization.png' | relative_url }}" alt="Audio-Visual Spatial Integration and Recursive Attention for Robust Sound Source Localization" loading="lazy">
@@ -998,7 +998,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICCVOnline-Class-Incremental-Learning-on-Stochastic-Blurry-Task-Boundary-via-Mask-and-Visual-Prompt-Tuning.png' | relative_url }}" alt="Online Class Incremental Learning on Stochastic Blurry Task Boundary via Mask and Visual Prompt Tuning" loading="lazy">
@@ -1018,7 +1018,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023SCIEStereoscopic-Vision-Recalling-Memory-for-Monocular-3D-Object-Detection.png' | relative_url }}" alt="Stereoscopic Vision Recalling Memory for Monocular 3D Object Detection" loading="lazy">
@@ -1038,7 +1038,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICIPRobust-Multispectral-Pedestrian-Detection-Via-Spectral-Position-Free-Feature-Mapping.png' | relative_url }}" alt="Robust Multispectral Pedestrian Detection Via Spectral Position-Free Feature Mapping" loading="lazy">
@@ -1058,7 +1058,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICASSPTowards-Robust-Audio-Based-Vehicle-Detection-via-Importance-Aware-Audio-Visual-Learning.png' | relative_url }}" alt="Towards Robust Audio-Based Vehicle Detection via Importance-Aware Audio-Visual Learning" loading="lazy">
@@ -1078,7 +1078,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-international" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICAASSPSimilarity-Relation-Preserving-Cross-Modal-Learning-for-Multispectral-Pedestrian-Detection-Against-Adversarial-Attacks.png' | relative_url }}" alt="Similarity Relation Preserving Cross-Modal Learning for Multispectral Pedestrian Detection Against Adversarial Attacks" loading="lazy">
@@ -1108,7 +1108,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2023</span>
+              <span class="year">KSC 2023</span>
             </div>
             <h3>Multimodal Deep Learning for Korean Fake News Detection</h3>
             <p class="author"><b>Dongjin Kim</b>, <b>Jung Uk Kim</b></p>
@@ -1128,7 +1128,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2023</span>
+              <span class="year">KSC 2023</span>
             </div>
             <h3>Multimodal Pedestrian Detection Using Attention and Multi Modal Guide</h3>
             <p class="author"><b>Seungho Shin</b>, <b>Jung Uk Kim</b></p>
@@ -1148,7 +1148,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Journal</span>
-              <span class="year">2023</span>
+              <span class="year">Journal of KIISE 2023</span>
             </div>
             <h3>Single-Modal Pedestrian Detection Leveraging Multimodal Knowledge for Blackout Situations</h3>
             <p class="author"><b>Seungho Shin</b>, <b>Jung Uk Kim</b></p>
@@ -1169,7 +1169,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2023</span>
+              <span class="year">KIBME 2023</span>
             </div>
             <h3>Effective 3D Object Detection using 2D Object Detection information</h3>
             <p class="author"><b>Youngmin Oh</b>, <b>Kyu Ri Park</b>, <b>Jung Uk Kim</b></p>
@@ -1190,7 +1190,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2023</span>
+              <span class="year">KIBME 2023</span>
             </div>
             <h3>Enhancing Multi-Modal Audio-Visual QA Model Performance via Single Modal Feature Maps with Added Noise Input</h3>
             <p class="author"><b>Kyu Ri Park</b>, <b>Youngmin Oh</b>, <b>Jung Uk Kim</b></p>
@@ -1214,7 +1214,7 @@ nav: false
           <div class="card-content">
             <div class="meta">
               <span class="category">Domestic Conference</span>
-              <span class="year">2022</span>
+              <span class="year">KSC 2022</span>
             </div>
             <h3>Automatic Notification of Dangerous Situations in Blind Spots via Image-based Pedestrian Detection using Deep Learning</h3>
             <p class="author"><b>Kyu Ri Park</b>, <b>Jung Uk Kim</b></p>
@@ -1270,19 +1270,41 @@ nav: false
 
   var filters = document.querySelectorAll('.publication-filters li');
   var items = document.querySelectorAll('.publication-item');
+  function applyFilter(filter) {
+    items.forEach(function(item) {
+      if (filter === '*') {
+        item.style.display = '';
+      } else {
+        var cls = filter.replace('.', '');
+        item.style.display = item.classList.contains(cls) ? '' : 'none';
+      }
+    });
+    /* Hide year dividers that have no visible publication under them */
+    var divider = null;
+    var hasVisible = false;
+    var closeYear = function() {
+      if (divider) divider.style.display = hasVisible ? '' : 'none';
+    };
+    Array.prototype.forEach.call(document.querySelector('.pub-container').children, function(el) {
+      if (el.classList.contains('pub-year-divider')) {
+        closeYear();
+        divider = el;
+        hasVisible = false;
+      } else if (el.classList.contains('publication-item') && el.style.display !== 'none') {
+        hasVisible = true;
+      }
+    });
+    closeYear();
+  }
+
+  /* Show only the default (active) category on load */
+  applyFilter(document.querySelector('.publication-filters .filter-active').getAttribute('data-filter'));
+
   filters.forEach(function(btn) {
     btn.addEventListener('click', function() {
       document.querySelector('.publication-filters .filter-active').classList.remove('filter-active');
       this.classList.add('filter-active');
-      var filter = this.getAttribute('data-filter');
-      items.forEach(function(item) {
-        if (filter === '*') {
-          item.style.display = '';
-        } else {
-          var cls = filter.replace('.', '');
-          item.style.display = item.classList.contains(cls) ? '' : 'none';
-        }
-      });
+      applyFilter(this.getAttribute('data-filter'));
       /* Force AOS to show visible items immediately without requiring scroll */
       items.forEach(function(item) {
         if (item.style.display !== 'none') {
