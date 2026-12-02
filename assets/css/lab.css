@@ -1609,11 +1609,21 @@ img { max-width: 100%; }
   line-height: 1.45;
 }
 
-.publication .card-content p.description {
-  font-size: 0.85rem;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
-  font-style: italic;
-  margin-bottom: 0;
+.publication .card-content .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-top: 8px;
+}
+
+.publication .card-content .tags span {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  background-color: color-mix(in srgb, var(--default-color), transparent 91%);
+  padding: 1px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
 }
 
 .publication .card-content .link {
