@@ -1282,6 +1282,14 @@ img { max-width: 100%; }
   list-style: none;
 }
 
+.publication .pub-author-note {
+  max-width: 880px;
+  margin: 0 auto 6px;
+  text-align: right;
+  font-size: 0.82rem;
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+}
+
 .publication .publication-filters li {
   flex: 1 1 0;
   padding: 13px 10px;
