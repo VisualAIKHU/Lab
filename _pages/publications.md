@@ -75,7 +75,7 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2026">ECCV 2026</span>
             </div>
             <h3>Different Changes Require Different Reasoning: Change-Type-Specialized Experts for Robust Change Captioning</h3>
-            <p class="author"><b>Jiyoung Park</b>, <b>InJae Oh</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Jiyoung Park</b><sup>*</sup>, <b>InJae Oh</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Change Captioning</span><span>#Vision-Language</span><span>#Mixture of Experts</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2609.01136"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -96,7 +96,7 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2026">ECCV 2026</span>
             </div>
             <h3>PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas</h3>
-            <p class="author"><b>Chan Lee</b>, Kimin Yun, Yuseok Bae, Seong Tae Kim, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Chan Lee</b>, Kimin Yun, Yuseok Bae, Seong Tae Kim<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Autonomous Driving</span><span>#Trajectory Prediction</span><span>#Controllable Generation</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2608.15230"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -117,10 +117,10 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2026">ECCV 2026</span>
             </div>
             <h3>Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time</h3>
-            <p class="author">Jae-Ho Lee, Jun-Yeong Moon, Min-Yeong Park, <b>Jung Uk Kim</b>, Gyeong-Moon Park</p>
+            <p class="author">Jae-Ho Lee, Jun-Yeong Moon, Min-Yeong Park, <b>Jung Uk Kim</b><sup>†</sup>, Gyeong-Moon Park<sup>†</sup></p>
             <div class="tags"><span>#Continual Learning</span><span>#Online Learning</span><span>#Domain Adaptation</span></div>
             <div class="link">
-              <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2409.10956"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2609.36442"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
             </div>
           </div>
         </div>
@@ -157,7 +157,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026">CVPR 2026</span>
             </div>
             <h3>Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning</h3>
-            <p class="author"><b>Subin Park</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Subin Park</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#MLLM</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2604.06824"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -178,7 +178,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026">CVPR 2026</span>
             </div>
             <h3>MonoSAOD: Monocular 3D Object Detection with Sparsely Annotated Label</h3>
-            <p class="author"><b>Junyoung Jung</b>, <b>Seokwon Kim</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Junyoung Jung</b><sup>*</sup>, <b>Seokwon Kim</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Monocular 3D Object Detection</span><span>#Sparse Annotation</span><span>#Autonomous Driving</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2604.01646"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -200,7 +200,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026">CVPR 2026</span>
             </div>
             <h3>Learning from Oblivion: Predicting Knowledge-Overflowed Weights via Retrodiction of Forgetting</h3>
-            <p class="author">Jinhyeok Jang, Jaehong Kim, <b>Jung Uk Kim</b></p>
+            <p class="author">Jinhyeok Jang, Jaehong Kim, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Weight Prediction</span><span>#Knowledge Transfer</span><span>#Forgetting</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2508.05059"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -221,7 +221,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings, 2026">CVPR Findings 2026</span>
             </div>
             <h3>From Adaptation to Generalization: Adaptive Visual Prompting for Medical Image Segmentation</h3>
-            <p class="author">Evren Çetinkaya, Sangmin Lee, <b>Jung Uk Kim</b>, Hong Joo Lee, Nassir Navab</p>
+            <p class="author">Evren Çetinkaya<sup>*</sup>, Sangmin Lee<sup>*</sup>, <b>Jung Uk Kim</b>, Hong Joo Lee<sup>†</sup>, Nassir Navab</p>
             <div class="tags"><span>#Medical Image Segmentation</span><span>#Visual Prompting</span><span>#Domain Generalization</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2604.17455"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -241,7 +241,7 @@ nav: false
               <span class="year" title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2026">ICASSP 2026</span>
             </div>
             <h3>Rationale-Guided Learning for Multimodal Emotion Recognition</h3>
-            <p class="author">Sujung Oh, <b>Jung Uk Kim</b>, Sangmin Lee</p>
+            <p class="author">Sujung Oh, <b>Jung Uk Kim</b><sup>†</sup>, Sangmin Lee<sup>†</sup></p>
             <div class="tags"><span>#Multimodal Emotion Recognition</span><span>#Rationale-Guided Learning</span><span>#Multimodal Human Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11464500"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -262,7 +262,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2026">AAAI 2026</span>
             </div>
             <h3>See, Rank, and Filter: Important Word-Aware Clip Filtering via Scene Understanding for Moment Retrieval and Highlight Detection</h3>
-            <p class="author"><b>YuEun Lee</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>YuEun Lee</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Moment Retrieval</span><span>#Highlight Detection</span><span>#Video Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2511.22906"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -284,7 +284,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2026">AAAI 2026</span>
             </div>
             <h3>Leveraging Textual Compositional Reasoning for Robust Change Captioning</h3>
-            <p class="author"><b>Kyu Ri Park</b>, <b>Jiyoung Park</b>, Seong Tae Kim, Hong Joo Lee, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Kyu Ri Park</b><sup>*</sup>, <b>Jiyoung Park</b><sup>*</sup>, Seong Tae Kim, Hong Joo Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Change Captioning</span><span>#Compositional Reasoning</span><span>#Vision-Language</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2511.22903"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -305,7 +305,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2026">AAAI 2026</span>
             </div>
             <h3>Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data</h3>
-            <p class="author"><b>Youngmin Oh</b>, Hyung-Il Kim, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Youngmin Oh</b>, Hyung-Il Kim, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Multi-Task Learning</span><span>#Partial Annotation</span><span>#Knowledge Retrieval</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2601.07474"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -325,7 +325,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2026">AAAI 2026</span>
             </div>
             <h3>Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation</h3>
-            <p class="author">Taeyeong Kim, SeungJoon Lee, <b>Jung Uk Kim</b>, MyeongAh Cho</p>
+            <p class="author">Taeyeong Kim, SeungJoon Lee, <b>Jung Uk Kim</b><sup>†</sup>, MyeongAh Cho<sup>†</sup></p>
             <div class="tags"><span>#Domain Generalization</span><span>#Semantic Segmentation</span><span>#Noisy Data</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2511.22948"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -369,7 +369,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025">CVPR 2025</span>
             </div>
             <h3>Object-aware Sound Source Localization via Audio-Visual Scene Understanding</h3>
-            <p class="author">Sung Jin Um, <b>Dongjin Kim</b>, Sangmin Lee, <b>Jung Uk Kim</b></p>
+            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Scene Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Um_Object-aware_Sound_Source_Localization_via_Audio-Visual_Scene_Understanding_CVPR_2025_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -389,7 +389,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2025">AAAI 2025</span>
             </div>
             <h3>Multispectral Pedestrian Detection with Sparsely Annotated Label</h3>
-            <p class="author"><b>Chan Lee</b>, <b>Seungho Shin</b>, Gyeong-Moon Park, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Chan Lee</b><sup>*</sup>, <b>Seungho Shin</b><sup>*</sup>, Gyeong-Moon Park<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Multispectral Pedestrian Detection</span><span>#Sparse Annotation</span><span>#Autonomous Driving</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/abs/2501.02640"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -410,7 +410,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2025">AAAI 2025</span>
             </div>
             <h3>Watch Video, Catch Keyword: Context-aware Keyword Attention for Moment Retrieval and Highlight Detection</h3>
-            <p class="author">Sung Jin Um, <b>Dongjin Kim</b>, Sangmin Lee, <b>Jung Uk Kim</b></p>
+            <p class="author">Sung Jin Um, <b>Dongjin Kim</b>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Moment Retrieval</span><span>#Highlight Detection</span><span>#Video Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/abs/2501.02504"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -576,7 +576,7 @@ nav: false
               <span class="year" title="Journal of KIISE, 2025">Journal of KIISE 2025</span>
             </div>
             <h3>Mixed Sound Source Localization via Audio-Visual Information Fusion</h3>
-            <p class="author"><b>YuEun Lee</b>, Sung Jin Um, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>YuEun Lee</b>, Sung Jin Um, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/16BQ0EOYACr-c_IAmryapxu7uiFZpH5Rz/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -596,7 +596,7 @@ nav: false
               <span class="year" title="Journal of Broadcast Engineering / KIBME, 2025">Journal of Broadcast Engineering 2025</span>
             </div>
             <h3>Video Moment Retrieval and Highlight Detection via Effective Fusion of Captions Generated by Vision-Language Models</h3>
-            <p class="author"><b>YuEun Lee</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>YuEun Lee</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Moment Retrieval</span><span>#Highlight Detection</span><span>#Vision-Language Model</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://www.kibme.org/resources/journal/20251201135150302.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -616,7 +616,7 @@ nav: false
               <span class="year" title="Korean Institute of Broadcast and Media Engineers (KIBME), 2025">KIBME 2025</span>
             </div>
             <h3>The Necessity of Training Strategies for Monocular 3D Object Detection under Adverse Weather Conditions</h3>
-            <p class="author"><b>Junyoung Jung</b>, <b>Seokwon Kim</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Junyoung Jung</b><sup>*</sup>, <b>Seokwon Kim</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Monocular 3D Object Detection</span><span>#Adverse Weather</span><span>#Autonomous Driving</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1_xZzo4bmTweF_hNjo_9cjpukTKIDkC36/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -676,7 +676,7 @@ nav: false
               <span class="year" title="Korean Institute of Broadcast and Media Engineers (KIBME), 2025">KIBME 2025</span>
             </div>
             <h3>Siamese Network-Based Knowledge Distillation Method for Domain-Robust Visual Question Answering</h3>
-            <p class="author"><b>InJae Oh</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>InJae Oh</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Visual Question Answering</span><span>#Knowledge Distillation</span><span>#Domain Robustness</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1js7IaeyW2C-6uD23N3DvpH0h3ZXbWz_K/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -736,7 +736,7 @@ nav: false
               <span class="year" title="Journal of KIISE, 2025">Journal of KIISE 2025</span>
             </div>
             <h3>Hierarchical Semantic Prompt Design for Robust Open-Vocabulary Object Detection</h3>
-            <p class="author"><b>Suyong Choi</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Suyong Choi</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Open-Vocabulary Object Detection</span><span>#Prompt Design</span><span>#Vision-Language</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1szPg2BxqBCM-9dwsCekEUqYZkvwsquYk/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -760,7 +760,7 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2024">ECCV 2024</span>
             </div>
             <h3>Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality</h3>
-            <p class="author"><b>Kyu Ri Park</b>, Hong Joo Lee, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Kyu Ri Park</b>, Hong Joo Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Audio-Visual Question Answering</span><span>#Missing Modality</span><span>#Multimodal Learning</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2407.16171"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -780,7 +780,7 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2024">ECCV 2024</span>
             </div>
             <h3>MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection</h3>
-            <p class="author"><b>Youngmin Oh</b>, Hyung-Il Kim, Seong Tae Kim, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Youngmin Oh</b>, Hyung-Il Kim, Seong Tae Kim<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Monocular 3D Object Detection</span><span>#Adverse Weather</span><span>#Diffusion Model</span><span>#Autonomous Driving</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2407.16448"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -801,7 +801,7 @@ nav: false
               <span class="year" title="European Conference on Computer Vision (ECCV), 2024">ECCV 2024</span>
             </div>
             <h3>Towards Model-Agnostic Dataset Condensation by Heterogeneous Models</h3>
-            <p class="author">Jun-Yeong Moon, <b>Jung Uk Kim</b>, Gyeong-Moon Park</p>
+            <p class="author">Jun-Yeong Moon, <b>Jung Uk Kim</b><sup>†</sup>, Gyeong-Moon Park<sup>†</sup></p>
             <div class="tags"><span>#Dataset Condensation</span><span>#Model-Agnostic</span><span>#Efficient Learning</span></div>
             <div class="link">
               <span class="badge-oral">Oral</span>
@@ -821,7 +821,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024">CVPR 2024</span>
             </div>
             <h3>Learning to Visually Localize Sound Sources from Mixtures without Prior Source Knowledge</h3>
-            <p class="author"><b>Dongjin Kim</b>, Sung Jin Um, Sangmin Lee, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Dongjin Kim</b><sup>*</sup>, Sung Jin Um<sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Sound Mixtures</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2403.17420"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -943,7 +943,7 @@ nav: false
               <span class="year" title="Journal of Broadcast Engineering, 2024">Journal of Broadcast Engineering 2024</span>
             </div>
             <h3>Robust 3D Object Detection Using 2D-Based Object Detection Information and Symmetry Knowledge</h3>
-            <p class="author"><b>Youngmin Oh</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Youngmin Oh</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#3D Object Detection</span><span>#Autonomous Driving</span><span>#Symmetry Knowledge</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1ttDGb2lUkhCIWzHn2DgDOVFRkNaiVS3F/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1027,7 +1027,7 @@ nav: false
               <span class="year" title="ACM International Conference on Multimedia (ACM MM), 2023">ACM MM 2023</span>
             </div>
             <h3>Audio-Visual Spatial Integration and Recursive Attention for Robust Sound Source Localization</h3>
-            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, <b>Jung Uk Kim</b></p>
+            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Attention</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2308.06087.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1047,7 +1047,7 @@ nav: false
               <span class="year" title="IEEE/CVF International Conference on Computer Vision (ICCV), 2023">ICCV 2023</span>
             </div>
             <h3>Online Class Incremental Learning on Stochastic Blurry Task Boundary via Mask and Visual Prompt Tuning</h3>
-            <p class="author">Jun-Yeong Moon, KeonHee Park, <b>Jung Uk Kim</b><sup>†</sup>, Gyeong-Moon Park<sup>†</sup></p>
+            <p class="author">Jun-Yeong Moon<sup>*</sup>, KeonHee Park<sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup>, Gyeong-Moon Park<sup>†</sup></p>
             <div class="tags"><span>#Continual Learning</span><span>#Online Learning</span><span>#Visual Prompt Tuning</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Moon_Online_Class_Incremental_Learning_on_Stochastic_Blurry_Task_Boundary_via_ICCV_2023_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1210,7 +1210,7 @@ nav: false
               <span class="year" title="Korean Institute of Broadcast and Media Engineers (KIBME), 2023">KIBME 2023</span>
             </div>
             <h3>Effective 3D Object Detection using 2D Object Detection information</h3>
-            <p class="author"><b>Youngmin Oh</b>, <b>Kyu Ri Park</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Youngmin Oh</b>, <b>Kyu Ri Park</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#3D Object Detection</span><span>#Autonomous Driving</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1du6XftlJLrFa3ldeySXzWPZBiUa1tzHa/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1231,7 +1231,7 @@ nav: false
               <span class="year" title="Korean Institute of Broadcast and Media Engineers (KIBME), 2023">KIBME 2023</span>
             </div>
             <h3>Enhancing Multi-Modal Audio-Visual QA Model Performance via Single Modal Feature Maps with Added Noise Input</h3>
-            <p class="author"><b>Kyu Ri Park</b>, <b>Youngmin Oh</b>, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Kyu Ri Park</b>, <b>Youngmin Oh</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Audio-Visual Question Answering</span><span>#Multimodal Learning</span><span>#Noise Robustness</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/10RkJw4IHQW_N7uCtKu373v9e9NcFlWAt/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1242,6 +1242,70 @@ nav: false
 
       
       <div class="pub-year-divider"><span>2022</span></div>
+      <!-- ════════════ 2022 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <div class="tag oral">Oral</div>
+            <img src="{{ '/assets/img/publication/2022/2022AAAITowards-Versatile-Pedestrian-Detector-with-Multisensory-Matching-and-Multispectral-Recalling-Memory.png' | relative_url }}" alt="Towards Versatile Pedestrian Detector with Multisensory-Matching and Multispectral Recalling Memory" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2022">AAAI 2022</span>
+            </div>
+            <h3>Towards Versatile Pedestrian Detector with Multisensory-Matching and Multispectral Recalling Memory</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Sungjune Park, Yong Man Ro</p>
+            <div class="tags"><span>#Pedestrian Detection</span><span>#Multispectral</span><span>#Memory Network</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ojs.aaai.org/index.php/AAAI/article/view/20001"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+              <span class="badge-oral">Oral</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2022/2022TCSVTUncertainty-Guided-Cross-Modal-Learning-for-Robust-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="Uncertainty-Guided Cross-Modal Learning for Robust Multispectral Pedestrian Detection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Journal</span>
+              <span class="year" title="IEEE Transactions on Circuits and Systems for Video Technology (TCSVT, IF: 11.1), 2022">IEEE TCSVT 2022</span>
+            </div>
+            <h3>Uncertainty-Guided Cross-Modal Learning for Robust Multispectral Pedestrian Detection</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Sungjune Park, Yong Man Ro</p>
+            <div class="tags"><span>#Multispectral Pedestrian Detection</span><span>#Uncertainty</span><span>#Cross-Modal Learning</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9419080"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2022/2022ICASSPRobust-Thermal-Infrared-Pedestrian-Detection-by-Associating-Visible-Pedestrian-Knowledge.png' | relative_url }}" alt="Robust Thermal Infrared Pedestrian Detection by Associating Visible Pedestrian Knowledge" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022">ICASSP 2022</span>
+            </div>
+            <h3>Robust Thermal Infrared Pedestrian Detection by Associating Visible Pedestrian Knowledge</h3>
+            <p class="author">Sungjune Park<sup>*</sup>, Dae Hwi Choi<sup>*</sup>, <b>Jung Uk Kim</b>, Yong Man Ro</p>
+            <div class="tags"><span>#Pedestrian Detection</span><span>#Thermal Infrared</span><span>#Knowledge Association</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9746886"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- ════════════ 2022 DOMESTIC ════════════ -->
 
       <div class="publication-item filter-domestic" data-aos="fade-up">
@@ -1260,6 +1324,351 @@ nav: false
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1N3bfgFxXy46C-DRXHRT00YS1dcvHDwDF/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-year-divider"><span>2021</span></div>
+      <!-- ════════════ 2021 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2021/2021ICCVRobust-Small-scale-Pedestrian-Detection-with-Cued-Recall-via-Memory-Learning.png' | relative_url }}" alt="Robust Small-scale Pedestrian Detection with Cued Recall via Memory Learning" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE/CVF International Conference on Computer Vision (ICCV), 2021">ICCV 2021</span>
+            </div>
+            <h3>Robust Small-scale Pedestrian Detection with Cued Recall via Memory Learning</h3>
+            <p class="author"><b>Jung Uk Kim</b><sup>*</sup>, Sungjune Park<sup>*</sup>, Yong Man Ro<sup>†</sup></p>
+            <div class="tags"><span>#Pedestrian Detection</span><span>#Small-Scale Object</span><span>#Memory Learning</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/ICCV2021/papers/Kim_Robust_Small-Scale_Pedestrian_Detection_With_Cued_Recall_via_Memory_Learning_ICCV_2021_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2021/2021SCIECUA-Loss-Class-Uncertainty-Aware-Gradient-Modulation-for-Robust-Object-Detection.png' | relative_url }}" alt="CUA Loss: Class Uncertainty-Aware Gradient Modulation for Robust Object Detection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Journal</span>
+              <span class="year" title="IEEE Transactions on Circuits and Systems for Video Technology (TCSVT, IF: 11.1), 2021">IEEE TCSVT 2021</span>
+            </div>
+            <h3>CUA Loss: Class Uncertainty-Aware Gradient Modulation for Robust Object Detection</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Seong Tae Kim, Hong Joo Lee, Sangmin Lee, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Uncertainty</span><span>#Loss Function</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9279279"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2021/2021ICASSPTowards-Robust-Training-of-Multi-Sensor-Data-Fusion-Network-Against-Adversarial-Examples-in-Semantic-Segmentation.png' | relative_url }}" alt="Towards Robust Training of Multi-Sensor Data Fusion Network Against Adversarial Examples in Semantic Segmentation" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2021">ICASSP 2021</span>
+            </div>
+            <h3>Towards Robust Training of Multi-Sensor Data Fusion Network Against Adversarial Examples in Semantic Segmentation</h3>
+            <p class="author">Youngjoon Yu, Hong Joo Lee, Byeong Cheon Kim, <b>Jung Uk Kim</b>, Yong Man Ro</p>
+            <div class="tags"><span>#Semantic Segmentation</span><span>#Adversarial Robustness</span><span>#Multi-Sensor Fusion</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9413772"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="pub-year-divider"><span>2020</span></div>
+      <!-- ════════════ 2020 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ECCVSACA-Net-Cybersickness-Assessment-of-Individual-Viewers-for-VR-Content-via-Graph-based-Symptom-Relation-Embedding.png' | relative_url }}" alt="SACA Net: Cybersickness Assessment of Individual Viewers for VR Content via Graph-based Symptom Relation Embedding" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="European Conference on Computer Vision (ECCV), 2020">ECCV 2020</span>
+            </div>
+            <h3>SACA Net: Cybersickness Assessment of Individual Viewers for VR Content via Graph-based Symptom Relation Embedding</h3>
+            <p class="author">Sangmin Lee, <b>Jung Uk Kim</b>, Hak Gu Kim, Seongyeop Kim, Yong Man Ro</p>
+            <div class="tags"><span>#Cybersickness Assessment</span><span>#Virtual Reality</span><span>#Graph Embedding</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123680171.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020CVPRStructure-Boundary-Preserving-Segmentation-for-Medical-Image-with-Ambiguous-Boundary.png' | relative_url }}" alt="Structure Boundary Preserving Segmentation for Medical Image with Ambiguous Boundary" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2020">CVPR 2020</span>
+            </div>
+            <h3>Structure Boundary Preserving Segmentation for Medical Image with Ambiguous Boundary</h3>
+            <p class="author">Hong Joo Lee, <b>Jung Uk Kim</b>, Sangmin Lee, Hak Gu Kim, Yong Man Ro</p>
+            <div class="tags"><span>#Medical Image Segmentation</span><span>#Boundary Preservation</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Lee_Structure_Boundary_Preserving_Segmentation_for_Medical_Image_With_Ambiguous_Boundary_CVPR_2020_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020SCIEBBC-Net-Bounding-Box-Critic-Network-for-Occlusion-Robust-Object-Detection.png' | relative_url }}" alt="BBC Net: Bounding-Box Critic Network for Occlusion-Robust Object Detection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Journal</span>
+              <span class="year" title="IEEE Transactions on Circuits and Systems for Video Technology (TCSVT, IF: 11.1), 2020">IEEE TCSVT 2020</span>
+            </div>
+            <h3>BBC Net: Bounding-Box Critic Network for Occlusion-Robust Object Detection</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Jungsu Kwon, Hak Gu Kim, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Occlusion Robustness</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8649739"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ICASSPITowards-High-Performance-Object-Detection-Task-Specific-Design-Considering-Classification-and-Localization-Separation.png' | relative_url }}" alt="Towards High-Performance Object Detection: Task-Specific Design Considering Classification and Localization Separation" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2020">ICASSP 2020</span>
+            </div>
+            <h3>Towards High-Performance Object Detection: Task-Specific Design Considering Classification and Localization Separation</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Seong Tae Kim, Eun Sung Kim, Sang-Keun Moon, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Task-Specific Design</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9054600"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ICIPTowards-Human-Like-Interpretable-Object-Detection-via-Spatial-Relation-Encoding.png' | relative_url }}" alt="Towards Human-Like Interpretable Object Detection via Spatial Relation Encoding" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2020">ICIP 2020</span>
+            </div>
+            <h3>Towards Human-Like Interpretable Object Detection via Spatial Relation Encoding</h3>
+            <p class="author"><b>Jung Uk Kim</b><sup>*</sup>, Sungjune Park<sup>*</sup>, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Interpretability</span><span>#Spatial Relation</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9190724"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ICIPClass-Incremental-Learning-with-Task-Selection.png' | relative_url }}" alt="Class Incremental Learning with Task-Selection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2020">ICIP 2020</span>
+            </div>
+            <h3>Class Incremental Learning with Task-Selection</h3>
+            <p class="author">Eun Sung Kim<sup>*</sup>, <b>Jung Uk Kim</b><sup>*</sup>, Sangmin Lee, Sang-Keun Moon, Yong Man Ro</p>
+            <div class="tags"><span>#Class Incremental Learning</span><span>#Continual Learning</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9190703"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ICIPComprehensive-Facial-Expression-Synthesis-using-Human-Interpretable-Language.png' | relative_url }}" alt="Comprehensive Facial Expression Synthesis using Human-Interpretable Language" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2020">ICIP 2020</span>
+            </div>
+            <h3>Comprehensive Facial Expression Synthesis using Human-Interpretable Language</h3>
+            <p class="author">Joanna Hong, <b>Jung Uk Kim</b>, Sangmin Lee, Yong Man Ro<sup>†</sup></p>
+            <div class="tags"><span>#Facial Expression Synthesis</span><span>#Vision-Language</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9191016"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2020/2020ICIPFake-Video-Detection-With-Certainty-Based-Attention-Network.png' | relative_url }}" alt="Fake Video Detection With Certainty-Based Attention Network" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2020">ICIP 2020</span>
+            </div>
+            <h3>Fake Video Detection With Certainty-Based Attention Network</h3>
+            <p class="author">Dae Hwi Choi, Hong Joo Lee, Sangmin Lee, <b>Jung Uk Kim</b>, Yong Man Ro</p>
+            <div class="tags"><span>#Fake Video Detection</span><span>#Attention</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/document/9190655"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="pub-year-divider"><span>2019</span></div>
+      <!-- ════════════ 2019 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2019/2019ICIPAttentive-Layer-Separation-for-Object-Classification-and-Object-Localization-in-Object-Detection.png' | relative_url }}" alt="Attentive Layer Separation for Object Classification and Object Localization in Object Detection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2019">ICIP 2019</span>
+            </div>
+            <h3>Attentive Layer Separation for Object Classification and Object Localization in Object Detection</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Attention</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8803439"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="pub-year-divider"><span>2018</span></div>
+      <!-- ════════════ 2018 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2018/2018ICIPObject-Bounding-Box-Critic-Networks-for-Occlusion-Robust-Object-Detection-in-Road-Scene.png' | relative_url }}" alt="Object Bounding-Box-Critic Networks for Occlusion Robust Object Detection in Road Scene" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="IEEE International Conference on Image Processing (ICIP), 2018">ICIP 2018</span>
+            </div>
+            <h3>Object Bounding-Box-Critic Networks for Occlusion Robust Object Detection in Road Scene</h3>
+            <p class="author"><b>Jung Uk Kim</b><sup>*</sup>, Jungsu Kwon<sup>*</sup>, Hak Gu Kim, Haesung Lee, Yong Man Ro</p>
+            <div class="tags"><span>#Object Detection</span><span>#Occlusion Robustness</span><span>#Road Scene</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8451034"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="pub-year-divider"><span>2017</span></div>
+      <!-- ════════════ 2017 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <div class="pub-placeholder">
+              <span class="venue-abbr">ACM MM</span>
+              <span class="venue-year">2017</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="ACM International Conference on Multimedia (ACM MM) Workshop, 2017">ACM MM Workshop 2017</span>
+            </div>
+            <h3>Robust and Real-Time Visual Tracking with Triplet Convolutional Neural Network</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Hak Gu Kim, Yong Man Ro</p>
+            <div class="tags"><span>#Visual Tracking</span><span>#Real-Time</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://dl.acm.org/doi/pdf/10.1145/3126686.3126740"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <div class="pub-placeholder">
+              <span class="venue-abbr">EMBC</span>
+              <span class="venue-year">2017</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2017">EMBC 2017</span>
+            </div>
+            <h3>Iterative Deep Convolutional Encoder-Decoder Network for Medical Image Segmentation</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Hak Gu Kim, Yong Man Ro<sup>†</sup></p>
+            <div class="tags"><span>#Medical Image Segmentation</span><span>#Encoder-Decoder</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8036917"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-domestic" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <div class="pub-placeholder">
+              <span class="venue-abbr">JKMS</span>
+              <span class="venue-year">2017</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">Domestic Journal</span>
+              <span class="year" title="Journal of Korea Multimedia Society, 2017">Journal of Korea Multimedia Society 2017</span>
+            </div>
+            <h3>Object Tracking based on Weight Sharing CNN Structure According to Search Area Setting Method Considering Object Movement</h3>
+            <p class="author"><b>Jung Uk Kim</b>, Hak Gu Kim, Yong Man Ro</p>
+            <div class="tags"><span>#Object Tracking</span><span>#Weight Sharing CNN</span></div>
           </div>
         </div>
       </div>
