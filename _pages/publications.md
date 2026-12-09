@@ -369,7 +369,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025">CVPR 2025</span>
             </div>
             <h3>Object-aware Sound Source Localization via Audio-Visual Scene Understanding</h3>
-            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <p class="author"><b>Sung Jin Um</b><sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Scene Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Um_Object-aware_Sound_Source_Localization_via_Audio-Visual_Scene_Understanding_CVPR_2025_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -410,7 +410,7 @@ nav: false
               <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2025">AAAI 2025</span>
             </div>
             <h3>Watch Video, Catch Keyword: Context-aware Keyword Attention for Moment Retrieval and Highlight Detection</h3>
-            <p class="author">Sung Jin Um, <b>Dongjin Kim</b>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <p class="author"><b>Sung Jin Um</b>, <b>Dongjin Kim</b>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Moment Retrieval</span><span>#Highlight Detection</span><span>#Video Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/abs/2501.02504"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -576,7 +576,7 @@ nav: false
               <span class="year" title="Journal of KIISE, 2025">Journal of KIISE 2025</span>
             </div>
             <h3>Mixed Sound Source Localization via Audio-Visual Information Fusion</h3>
-            <p class="author"><b>YuEun Lee</b>, Sung Jin Um, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <p class="author"><b>YuEun Lee</b>, <b>Sung Jin Um</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/16BQ0EOYACr-c_IAmryapxu7uiFZpH5Rz/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -821,7 +821,7 @@ nav: false
               <span class="year" title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024">CVPR 2024</span>
             </div>
             <h3>Learning to Visually Localize Sound Sources from Mixtures without Prior Source Knowledge</h3>
-            <p class="author"><b>Dongjin Kim</b><sup>*</sup>, Sung Jin Um<sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <p class="author"><b>Dongjin Kim</b><sup>*</sup>, <b>Sung Jin Um</b><sup>*</sup>, Sangmin Lee<sup>†</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Sound Mixtures</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2403.17420"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -923,7 +923,7 @@ nav: false
               <span class="year" title="Korea Computer Congress (KCC), 2024">KCC 2024</span>
             </div>
             <h3>Robust Video Moment Retrieval and Highlight Detection with Using Large Vision-Language Model</h3>
-            <p class="author">Sung Jin Um, <b>Jung Uk Kim</b></p>
+            <p class="author"><b>Sung Jin Um</b>, <b>Jung Uk Kim</b></p>
             <div class="tags"><span>#Moment Retrieval</span><span>#Highlight Detection</span><span>#Vision-Language Model</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://drive.google.com/file/d/1XU5iOIaLE7N0c6w0QrbQvXMX7M9gpd9M/view"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1027,7 +1027,7 @@ nav: false
               <span class="year" title="ACM International Conference on Multimedia (ACM MM), 2023">ACM MM 2023</span>
             </div>
             <h3>Audio-Visual Spatial Integration and Recursive Attention for Robust Sound Source Localization</h3>
-            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <p class="author"><b>Sung Jin Um</b><sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Attention</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2308.06087.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
