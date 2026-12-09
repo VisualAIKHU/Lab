@@ -20,9 +20,47 @@ nav: false
       <li data-filter=".filter-domestic">Domestic</li>
     </ul>
 
+    <p class="pub-author-note"><sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Corresponding author</p>
+
     <div class="pub-container">
 
-      
+      <div class="pub-year-divider"><span>2027</span></div>
+      <!-- ════════════ 2027 INTERNATIONAL ════════════ -->
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2027/2027AAAI-GeoDistill-Distilling-Volumetric-Scene-Geometry-for-Camera-Only-3D-Object-Detection.png' | relative_url }}" alt="GeoDistill: Distilling Volumetric Scene Geometry for Camera-Only 3D Object Detection" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2027">AAAI 2027</span>
+            </div>
+            <h3>GeoDistill: Distilling Volumetric Scene Geometry for Camera-Only 3D Object Detection</h3>
+            <p class="author">Jongkyung Im<sup>*</sup>, Taegoo Kang<sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup>, Sung-Ho Bae<sup>†</sup></p>
+            <div class="tags"><span>#3D Object Detection</span><span>#Knowledge Distillation</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <img src="{{ '/assets/img/publication/2027/2027AAAI-Learning-to-Orchestrate-Vision-Foundation-Models-for-Multi-Task-Dense-Prediction.png' | relative_url }}" alt="Learning to Orchestrate Vision Foundation Models for Multi-Task Dense Prediction" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">International Conference</span>
+              <span class="year" title="AAAI Conference on Artificial Intelligence (AAAI), 2027">AAAI 2027</span>
+            </div>
+            <h3>Learning to Orchestrate Vision Foundation Models for Multi-Task Dense Prediction</h3>
+            <p class="author">Donghyun Han, Yuseok Bae, <b>Jung Uk Kim</b><sup>†</sup>, Hyung-Il Kim<sup>†</sup></p>
+            <div class="tags"><span>#Multi-Task Learning</span><span>#Vision Foundation Model</span></div>
+          </div>
+        </div>
+      </div>
+
       <div class="pub-year-divider"><span>2026</span></div>
       <!-- ════════════ 2026 INTERNATIONAL ════════════ -->
 
@@ -989,7 +1027,7 @@ nav: false
               <span class="year" title="ACM International Conference on Multimedia (ACM MM), 2023">ACM MM 2023</span>
             </div>
             <h3>Audio-Visual Spatial Integration and Recursive Attention for Robust Sound Source Localization</h3>
-            <p class="author">Sung Jin Um*, <b>Dongjin Kim</b>*, <b>Jung Uk Kim</b></p>
+            <p class="author">Sung Jin Um<sup>*</sup>, <b>Dongjin Kim</b><sup>*</sup>, <b>Jung Uk Kim</b></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#Attention</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2308.06087.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
@@ -1009,7 +1047,7 @@ nav: false
               <span class="year" title="IEEE/CVF International Conference on Computer Vision (ICCV), 2023">ICCV 2023</span>
             </div>
             <h3>Online Class Incremental Learning on Stochastic Blurry Task Boundary via Mask and Visual Prompt Tuning</h3>
-            <p class="author">Jun-Yeong Moon, KeonHee Park, <b>Jung Uk Kim</b>*, Gyeong-Moon Park*</p>
+            <p class="author">Jun-Yeong Moon, KeonHee Park, <b>Jung Uk Kim</b><sup>†</sup>, Gyeong-Moon Park<sup>†</sup></p>
             <div class="tags"><span>#Continual Learning</span><span>#Online Learning</span><span>#Visual Prompt Tuning</span></div>
             <div class="link">
               <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Moon_Online_Class_Incremental_Learning_on_Stochastic_Blurry_Task_Boundary_via_ICCV_2023_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
