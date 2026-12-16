@@ -499,6 +499,103 @@ img { max-width: 100%; }
   .hero-section .hero-buttons .btn-hero { padding: 14px 24px; font-size: 15px; }
 }
 
+/* Full-screen hero (home) */
+.lab-main .hero-section.hero-full {
+  --header-h: 62px;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+.hero-full .hero-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Soft veil so the title stays readable over the illustration */
+.hero-full .hero-background::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 46% 30% at 50% 50%, rgba(255, 255, 255, 0.86) 0%, rgba(255, 255, 255, 0.6) 55%, rgba(255, 255, 255, 0) 100%);
+}
+
+.hero-full .hero-title {
+  position: relative;
+  z-index: 3;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.hero-full .hero-title h1 {
+  margin: 0;
+  font-family: var(--heading-font);
+  font-size: clamp(2.6rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--heading-color);
+}
+
+.hero-full .hero-subtitle {
+  margin: 14px 0 0;
+  font-family: var(--heading-font);
+  font-size: clamp(1rem, 1.9vw, 1.35rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--heading-color), transparent 20%);
+}
+
+.hero-full .hero-scroll-down {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.75);
+  color: color-mix(in srgb, var(--heading-color), transparent 35%);
+  text-decoration: none;
+  animation: hero-bob 1.8s ease-in-out infinite;
+  transition: color 0.2s ease;
+}
+
+.hero-full .hero-scroll-down:hover { color: var(--accent-color); }
+
+@keyframes hero-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-full .hero-scroll-down { animation: none; }
+}
+
+/* Portrait screens: fill the hero instead of letterboxing the illustration */
+@media (max-aspect-ratio: 1/1) {
+  .hero-full .hero-bg-image { object-fit: cover; }
+  .hero-full .hero-background::after {
+    background: radial-gradient(ellipse 90% 24% at 50% 50%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.6) 60%, rgba(255, 255, 255, 0) 100%);
+  }
+}
+
+#about { scroll-margin-top: 62px; }
+
 /* ============================================================
    About Section
 ============================================================ */

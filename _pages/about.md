@@ -6,41 +6,26 @@ nav: false
 ---
 
 <!-- ======= Hero Section ======= -->
-<section class="hero-section">
-
-  <div class="hero-inner">
-    <div class="hero-col-text" data-aos="fade-up" data-aos-delay="100">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="badge">✨ Visual AI Lab @KHU</span>
-        </div>
-        <h1>Visual AI Lab.</h1>
-        <div class="hero-buttons">
-          <a href="{{ '/contact/' | relative_url }}" class="btn-hero btn-primary-hero">
-            <span>How to Join</span>
-            <i class="bi bi-arrow-right" style="margin-left:8px;"></i>
-          </a>
-          <a href="{{ '/publications/' | relative_url }}" class="btn-hero btn-outline-hero">
-            <i class="bi bi-file-text" style="margin-right:8px;"></i>
-            <span>Publications</span>
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="hero-col-visual" data-aos="fade-up" data-aos-delay="200">
-      <!-- visual placeholder — replace with lab image/video -->
-    </div>
-  </div>
+<section class="hero-section hero-full">
 
   <div class="hero-background">
-    <img src="{{ '/assets/img/home/campus2.jpeg' | relative_url }}" class="hero-bg-video" alt="" aria-hidden="true">
+    <img src="{{ '/assets/img/research/multimodal_light.png' | relative_url }}" class="hero-bg-image" alt="" aria-hidden="true">
   </div>
+
+  <div class="hero-title" data-aos="fade-up" data-aos-delay="100">
+    <h1>Visual AI Lab.</h1>
+    <p class="hero-subtitle">Kyung Hee University</p>
+  </div>
+
+  <a href="#about" class="hero-scroll-down" aria-label="Scroll down">
+    <i class="bi bi-chevron-down"></i>
+  </a>
 
 </section>
 <!-- End Hero Section -->
 
 <!-- ======= About Section ======= -->
-<section class="about-section light-background">
+<section id="about" class="about-section light-background">
 
   <div class="about-inner">
 
