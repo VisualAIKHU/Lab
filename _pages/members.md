@@ -81,9 +81,10 @@ nav: false
         </div>
       </div>
 
-      <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+      <div class="team-member has-egg" data-aos="fade-up" data-aos-delay="100">
         <div class="member-image">
           <img src="{{ '/assets/img/team/Chan%20Lee.jpg' | relative_url }}" alt="Chan Lee">
+          <img src="{{ '/assets/img/team/dark_chan_black.webp' | relative_url }}" alt="" class="member-egg" loading="lazy">
         </div>
         <div class="member-content">
           <h3>Chan Lee</h3>
@@ -190,7 +191,7 @@ nav: false
 
       <div class="team-member" data-aos="fade-up" data-aos-delay="150">
         <div class="member-image">
-          <img src="{{ '/assets/img/team/MinSeo%20Kang.jpg' | relative_url }}" alt="Minseo Kang">
+          <img src="{{ '/assets/img/team/MinSeo%20Kang.png' | relative_url }}" alt="Minseo Kang">
         </div>
         <div class="member-content">
           <h3>Minseo Kang</h3>

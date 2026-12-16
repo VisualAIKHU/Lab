@@ -130,3 +130,31 @@
     newsToggleBtn.addEventListener("click", newsToggle);
   }
 })();
+
+/* ============================================================
+   Dark mode toggle (preference is remembered in localStorage)
+============================================================ */
+(function () {
+  const btns = document.querySelectorAll('.theme-toggle');
+  if (!btns.length) return;
+  const root = document.documentElement;
+  const sync = () => btns.forEach((b) => b.setAttribute('aria-pressed', root.getAttribute('data-theme') === 'dark'));
+  btns.forEach((btn) => btn.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    try { localStorage.setItem('lab-theme', dark ? 'dark' : 'light'); } catch (e) {}
+    sync();
+  }));
+  sync();
+})();
+
+/* ============================================================
+   Easter egg: dark mode only, click a .has-egg member card
+============================================================ */
+document.querySelectorAll('.team-member.has-egg').forEach((card) => {
+  card.addEventListener('click', (e) => {
+    if (e.target.closest('a')) return;
+    if (document.documentElement.getAttribute('data-theme') !== 'dark') return;
+    card.classList.toggle('egg-on');
+  });
+});

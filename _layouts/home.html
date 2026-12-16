@@ -7,6 +7,11 @@
   <meta name="description" content="{{ site.description }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo-mark.svg' | relative_url }}">
 
+  <!-- Apply the saved theme before the page paints -->
+  <script>
+    try { if (localStorage.getItem('lab-theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+  </script>
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -99,6 +104,11 @@
     </div>
   </footer>
   <!-- End Footer -->
+
+  <!-- Dark mode toggle -->
+  <button type="button" class="theme-toggle is-floating" aria-label="Toggle dark mode">
+    <i class="bi bi-moon-stars-fill"></i><i class="bi bi-sun-fill"></i>
+  </button>
 
   <!-- Scroll Top -->
   <a href="#" class="scroll-top-btn">
