@@ -94,11 +94,10 @@
     document.addEventListener("scroll", toggleScrollTop);
   }
 
-  /* AOS init */
-  function aosInit() {
-    AOS.init({ duration: 600, easing: "ease-in-out", once: true, mirror: false });
-  }
-  window.addEventListener("load", aosInit);
+  /* Scroll animations: the library is only loaded on the home page */
+  window.addEventListener("load", () => {
+    if (typeof AOS !== "undefined") AOS.init({ duration: 600, easing: "ease-in-out", once: true, mirror: false });
+  });
 
   /* News expand/collapse */
   const newsToggleBtn = document.querySelector("#news-toggle-btn");

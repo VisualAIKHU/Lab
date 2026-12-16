@@ -12,7 +12,7 @@ nav: false
     <img src="{{ '/assets/img/home/campus1.jpeg' | relative_url }}" class="hero-bg-image" alt="" aria-hidden="true">
   </div>
 
-  <div class="hero-title" data-aos="fade-up" data-aos-delay="100">
+  <div class="hero-title">
     <h1>Visual AI Lab.</h1>
     <p class="hero-subtitle">Kyung Hee University, Korea</p>
   </div>
