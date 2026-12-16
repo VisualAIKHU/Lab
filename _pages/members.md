@@ -3,6 +3,7 @@ layout: home
 title: Members
 permalink: /members/
 nav: false
+scroll_animations: true
 ---
 
 <section class="team-section">

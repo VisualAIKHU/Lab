@@ -4,6 +4,7 @@ title: Gallery
 permalink: /gallery/
 nav: true
 nav_order: 6
+scroll_animations: true
 ---
 
 <section class="gallery-section section">

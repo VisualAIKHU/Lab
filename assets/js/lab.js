@@ -94,7 +94,7 @@
     document.addEventListener("scroll", toggleScrollTop);
   }
 
-  /* Scroll animations: the library is only loaded on the home page */
+  /* Scroll animations: the library is only loaded on pages with scroll_animations: true */
   window.addEventListener("load", () => {
     if (typeof AOS !== "undefined") AOS.init({ duration: 600, easing: "ease-in-out", once: true, mirror: false });
   });

@@ -1833,16 +1833,37 @@ img { max-width: 100%; }
   background: var(--accent-color);
 }
 
-.research .research-task { padding-top: 30px; scroll-margin-top: 90px; }
+/* Each task (title + its papers) sits in its own box so it reads as one group */
+.research .research-task {
+  margin-top: 22px;
+  padding: 22px 24px 26px;
+  border-radius: 14px;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  scroll-margin-top: 90px;
+}
 
 .research .research-task h4 {
-  margin: 0 0 16px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--accent-color);
 }
+
+.research .research-task h4::before {
+  content: "";
+  flex: none;
+  width: 4px;
+  height: 1.1em;
+  border-radius: 2px;
+  background: var(--accent-color);
+}
+
+@media (max-width: 580px) { .research .research-task { padding: 18px 16px 20px; } }
 
 .research .research-papers {
   display: grid;
@@ -2977,6 +2998,7 @@ img { max-width: 100%; }
 [data-theme="dark"] .image-secondary { border-color: #131a28; }
 
 /* Cards turn dark; paper figures keep a light panel because the figures are drawn on white */
+[data-theme="dark"] .research .research-task { background: #151c2a; border-color: #263043; box-shadow: none; }
 [data-theme="dark"] .research .research-paper,
 [data-theme="dark"] .publication .publication-card { background: #1a2130; }
 

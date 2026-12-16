@@ -20,8 +20,8 @@
   <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-  {% if page.url == '/' %}
-  <!-- AOS (Animate on Scroll): home page only -->
+  {% if page.scroll_animations %}
+  <!-- AOS (Animate on Scroll): only on pages with scroll_animations: true -->
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   {% endif %}
 
@@ -117,8 +117,8 @@
     <i class="bi bi-arrow-up-short"></i>
   </a>
 
-  {% if page.url == '/' %}
-  <!-- AOS JS: home page only -->
+  {% if page.scroll_animations %}
+  <!-- AOS JS: only on pages with scroll_animations: true -->
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   {% endif %}
 

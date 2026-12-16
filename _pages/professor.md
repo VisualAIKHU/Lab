@@ -3,6 +3,7 @@ layout: home
 title: Professor
 permalink: /professor/
 nav: false
+scroll_animations: true
 ---
 
 <section class="team-section">

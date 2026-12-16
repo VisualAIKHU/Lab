@@ -3,6 +3,7 @@ layout: home
 title: Visual AI Lab
 permalink: /
 nav: false
+scroll_animations: true
 ---
 
 <!-- ======= Hero Section ======= -->
@@ -12,7 +13,7 @@ nav: false
     <img src="{{ '/assets/img/home/campus1.jpeg' | relative_url }}" class="hero-bg-image" alt="" aria-hidden="true">
   </div>
 
-  <div class="hero-title">
+  <div class="hero-title" data-aos="fade-up" data-aos-delay="100">
     <h1>Visual AI Lab.</h1>
     <p class="hero-subtitle">Kyung Hee University, Korea</p>
   </div>

@@ -3,6 +3,7 @@ layout: home
 title: Research
 permalink: /research/
 nav: false
+scroll_animations: true
 ---
 
 <section class="research section">
