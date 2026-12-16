@@ -149,11 +149,12 @@
 })();
 
 /* ============================================================
-   Easter egg: dark mode only, click a .has-egg member card
+   Easter egg: dark mode only, click the hotspot on a .has-egg member photo
 ============================================================ */
 document.querySelectorAll('.team-member.has-egg').forEach((card) => {
-  card.addEventListener('click', (e) => {
-    if (e.target.closest('a')) return;
+  const spot = card.querySelector('.egg-hotspot');
+  if (!spot) return;
+  spot.addEventListener('click', () => {
     if (document.documentElement.getAttribute('data-theme') !== 'dark') return;
     card.classList.toggle('egg-on');
   });

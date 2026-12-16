@@ -85,6 +85,7 @@ nav: false
         <div class="member-image">
           <img src="{{ '/assets/img/team/Chan%20Lee.jpg' | relative_url }}" alt="Chan Lee">
           <img src="{{ '/assets/img/team/Chan%20Lee2.webp' | relative_url }}" alt="" class="member-egg" loading="lazy">
+          <button type="button" class="egg-hotspot" style="--egg-x:30%;--egg-y:51%;--egg-w:24%;--egg-h:9%;" aria-label="Toggle photo" tabindex="-1"></button>
         </div>
         <div class="member-content">
           <h3>Chan Lee</h3>
@@ -155,9 +156,11 @@ nav: false
         </div>
       </div>
 
-      <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+      <div class="team-member has-egg" data-aos="fade-up" data-aos-delay="200">
         <div class="member-image">
           <img src="{{ '/assets/img/team/Heewon%20Hong.jpg' | relative_url }}" alt="Heewon Hong">
+          <img src="{{ '/assets/img/team/Heewon%20Hong2.webp' | relative_url }}" alt="" class="member-egg" loading="lazy">
+          <button type="button" class="egg-hotspot" style="--egg-x:19%;--egg-y:36%;--egg-w:12%;--egg-h:16%;" aria-label="Toggle photo" tabindex="-1"></button>
         </div>
         <div class="member-content">
           <h3>Heewon Hong</h3>
