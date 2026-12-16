@@ -97,6 +97,11 @@ img { max-width: 100%; }
   margin-right: auto;
 }
 
+.lab-header .logo .logo-mark { height: 34px; width: auto; margin-right: 8px; }
+.lab-header .logo .logo-mark-light { display: none; }
+
+@media (max-width: 767px) { .lab-header .logo .logo-mark { height: 28px; margin-right: 7px; } }
+
 .lab-header .logo .sitename {
   font-size: 28px;
   margin: 0;
@@ -623,6 +628,10 @@ img { max-width: 100%; }
   border-bottom-color: transparent;
   box-shadow: none;
 }
+
+/* White logo mark while the header sits on the photo */
+.has-hero:not(.mobile-nav-active) .lab-header:not(.header-scrolled) .logo-mark-dark { display: none; }
+.has-hero:not(.mobile-nav-active) .lab-header:not(.header-scrolled) .logo-mark-light { display: block; }
 
 @media (min-width: 768px) {
   .has-hero .lab-header:not(.header-scrolled) .lab-navmenu > ul > li > a::before { background-color: #fff; }

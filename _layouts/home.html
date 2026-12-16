@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/logo-mark.svg' | relative_url }}">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +29,8 @@
     <div class="container" style="max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;">
 
       <a href="{{ '/' | relative_url }}" class="logo" style="display:flex;align-items:center;text-decoration:none;margin-right:auto;">
+        <img src="{{ '/assets/img/logo-mark.svg' | relative_url }}" alt="" class="logo-mark logo-mark-dark">
+        <img src="{{ '/assets/img/logo-mark-light.svg' | relative_url }}" alt="" class="logo-mark logo-mark-light">
         <h1 class="sitename" style="font-size:26px;margin:0;font-weight:700;font-family:'Montserrat',sans-serif;">Visual AI Lab</h1>
       </a>
 
