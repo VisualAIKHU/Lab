@@ -160,7 +160,7 @@ nav: false
             <p class="author"><b>Subin Park</b>, <b>Jung Uk Kim</b><sup>†</sup></p>
             <div class="tags"><span>#Sound Source Localization</span><span>#Audio-Visual Understanding</span><span>#MLLM</span></div>
             <div class="link">
-              <a class="btn btn-outline btn-sm" target="_blank" href="https://arxiv.org/pdf/2604.06824"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://openaccess.thecvf.com/content/CVPR2026/papers/Park_Generate_Analyze_and_Refine_Training-Free_Sound_Source_Localization_via_MLLM_CVPR_2026_paper.pdf"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
               <a class="btn btn-outline btn-sm" target="_blank" href="https://visualaikhu.github.io/GAR-SSL/"><i class="bi bi-globe2"></i> Project</a>
             </div>
           </div>

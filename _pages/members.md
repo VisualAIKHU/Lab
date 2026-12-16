@@ -28,7 +28,7 @@ nav: false
         <div class="member-content">
           <h3>Subin Park</h3>
           <span class="member-role">Ph.D. Student</span>
-          <p class="member-research">Multimodal Learning<br>Sound Source Localization</p>
+          <p class="member-research">Multimodal Reasoning<br>Sound Source Localization<br>Audio-Visual Scene Understanding</p>
           <p class="member-email"><a href="mailto:subin.park@khu.ac.kr">subin.park@khu.ac.kr</a></p>
         </div>
       </div>
