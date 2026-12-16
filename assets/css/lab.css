@@ -137,7 +137,7 @@ img { max-width: 100%; }
     font-size: 15px;
     padding: 0 2px;
     font-family: var(--nav-font);
-    font-weight: 500;
+    font-weight: 600;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -236,7 +236,7 @@ img { max-width: 100%; }
     padding: 10px 20px;
     font-family: var(--nav-font);
     font-size: 17px;
-    font-weight: 500;
+    font-weight: 600;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -2487,3 +2487,143 @@ img { max-width: 100%; }
   border-color: rgba(255,255,255,0.7);
   color: #fff;
 }
+
+/* ============================================================
+   Dark mode  (html[data-theme="dark"], toggled from the header)
+============================================================ */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 75%);
+  background: var(--surface-color);
+  color: var(--heading-color);
+  font-family: var(--default-font);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover { color: var(--accent-color); border-color: var(--accent-color); }
+.theme-toggle .bi-sun-fill { display: none; }
+
+/* Floating button, bottom-left (the scroll-top button sits bottom-right) */
+.theme-toggle.is-floating {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 99998;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 18px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+}
+
+.theme-toggle.is-floating:hover { transform: translateY(-2px); }
+
+/* Small switch in the footer */
+
+[data-theme="dark"] { color-scheme: dark; }
+
+[data-theme="dark"] {
+  --background-color: #0f1420;
+  --default-color: #c3cad6;
+  --heading-color: #f1f4f9;
+  --accent-color: #ff8080;
+  --surface-color: #1a2130;
+  --contrast-color: #ffffff;
+  --nav-color: #c3cad6;
+  --nav-hover-color: #ff9c9c;
+  --nav-mobile-background-color: #1a2130;
+  --nav-dropdown-background-color: #1a2130;
+  --nav-dropdown-color: #c3cad6;
+  --nav-dropdown-hover-color: #ff9c9c;
+}
+
+[data-theme="dark"] .theme-toggle .bi-sun-fill { display: inline-block; }
+[data-theme="dark"] .theme-toggle .bi-moon-stars-fill { display: none; }
+[data-theme="dark"] .theme-toggle.is-floating { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); }
+
+[data-theme="dark"] .lab-header {
+  --background-color: #121826;
+  --surface-color: #1a2130;
+  border-bottom-color: #232c3d;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Home header stays transparent over the hero photo until scrolled */
+[data-theme="dark"] .has-hero:not(.mobile-nav-active) .lab-header:not(.header-scrolled) {
+  --nav-color: rgba(255, 255, 255, 0.9);
+  --nav-hover-color: #fff;
+}
+
+[data-theme="dark"] .lab-header .logo-mark-dark { display: none; }
+[data-theme="dark"] .lab-header .logo-mark-light { display: block; }
+
+/* Solid buttons and badges keep a deep red so white text stays readable */
+[data-theme="dark"] .news-card .news-date,
+[data-theme="dark"] .publication .publication-filters li.filter-active,
+[data-theme="dark"] .publication .card-content .meta .year,
+[data-theme="dark"] .gallery-filters li.filter-active,
+[data-theme="dark"] .scroll-top-btn { --accent-color: #b32626; }
+
+[data-theme="dark"] .lab-main .hero-section.hero-full,
+[data-theme="dark"] .lab-main .recent-pubs-section { background-color: var(--background-color); }
+
+[data-theme="dark"] .pub-carousel { background: #1a2130; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+
+[data-theme="dark"] .news-card {
+  border-color: #2a3447;
+  background: linear-gradient(180deg, #1f2738 0%, #171e2c 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 3px 0 #0a0e17, 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .news-card:hover {
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07) inset, 0 5px 0 #0a0e17, 0 14px 26px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="dark"] .join-section .info-card {
+  border-color: #2a3447;
+  background: #1a2130;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .join-section .info-badge { color: #cbd5e1; background: #2a3447; }
+
+[data-theme="dark"] .join-section .info-tags a,
+[data-theme="dark"] .join-section .btn-info-secondary { background: transparent; border-color: #44506a; color: #e5e9f0; }
+
+[data-theme="dark"] .join-section .info-tags a:hover,
+[data-theme="dark"] .join-section .btn-info-primary { background: #f1f4f9; border-color: #f1f4f9; color: #111827; }
+
+[data-theme="dark"] .join-section .btn-info-primary:hover { background: #fff; color: #111827; }
+[data-theme="dark"] .join-section .btn-info-secondary:hover { border-color: #f1f4f9; color: #fff; }
+
+/* Cards turn dark; paper figures keep a light panel because the figures are drawn on white */
+[data-theme="dark"] .research .research-paper,
+[data-theme="dark"] .publication .publication-card { background: #1a2130; }
+
+[data-theme="dark"] .research .paper-figure,
+[data-theme="dark"] .publication .card-image,
+[data-theme="dark"] .pub-slide-figure { background: #f3f5f8; }
+
+[data-theme="dark"] .publication .card-image .overlay .icon-btn { color: #9c1717; }
+
+/* Easter egg: in dark mode, clicking a .has-egg member card swaps in the alternate photo */
+.team-member .member-image .member-egg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
+}
+
+[data-theme="dark"] .team-member.has-egg { cursor: pointer; }
+[data-theme="dark"] .team-member.has-egg.egg-on .member-egg { opacity: 1; transform: none; }
