@@ -32,6 +32,48 @@
     });
   });
 
+  /* Header turns solid after scrolling (home hero) */
+  const labHeader = document.querySelector(".lab-header");
+  function toggleHeaderScrolled() {
+    if (labHeader) labHeader.classList.toggle("header-scrolled", window.scrollY > 40);
+  }
+  toggleHeaderScrolled();
+  document.addEventListener("scroll", toggleHeaderScrolled, { passive: true });
+
+  /* Recent publications carousel (home) */
+  document.querySelectorAll(".pub-carousel").forEach((carousel) => {
+    const slides = carousel.querySelectorAll(".pub-slide");
+    const dotsBox = carousel.querySelector(".pub-carousel-dots");
+    if (slides.length < 2) return;
+    let index = 0;
+    let timer = null;
+    const dots = Array.from(slides, (_, i) => {
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.setAttribute("aria-label", "Show publication " + (i + 1));
+      dot.addEventListener("click", () => { show(i); restart(); });
+      dotsBox.appendChild(dot);
+      return dot;
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      slides.forEach((s, n) => s.classList.toggle("is-active", n === index));
+      dots.forEach((d, n) => d.classList.toggle("is-active", n === index));
+    }
+    function stop() { clearInterval(timer); timer = null; }
+    function restart() {
+      stop();
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      timer = setInterval(() => show(index + 1), 5000);
+    }
+    carousel.querySelector(".prev").addEventListener("click", () => { show(index - 1); restart(); });
+    carousel.querySelector(".next").addEventListener("click", () => { show(index + 1); restart(); });
+    carousel.addEventListener("mouseenter", stop);
+    carousel.addEventListener("mouseleave", restart);
+    show(0);
+    restart();
+  });
+
   /* Scroll top button */
   const scrollTopBtn = document.querySelector(".scroll-top-btn");
 
@@ -60,40 +102,30 @@
 
   /* News expand/collapse */
   const newsToggleBtn = document.querySelector("#news-toggle-btn");
-  const newsContent = document.querySelector(".news-content");
-  const newsTable = document.querySelector(".news-table");
-  const NEWS_MIN_ITEMS = 10;
+  const newsList = document.querySelector(".news-list");
+  const NEWS_MIN_ITEMS = 6;
   let newsExpanded = true;
 
   function newsToggle() {
-    if (!newsToggleBtn || !newsContent || !newsTable) return;
+    if (!newsToggleBtn || !newsList) return;
 
-    const rows = newsTable.querySelector("tbody").children;
+    const rows = newsList.children;
 
-    if (rows.length < NEWS_MIN_ITEMS) {
+    if (rows.length <= NEWS_MIN_ITEMS) {
       newsToggleBtn.style.display = "none";
-    } else {
-      if (newsExpanded) {
-        newsExpanded = false;
-        newsToggleBtn.textContent = "Show More";
-        for (let i = NEWS_MIN_ITEMS; i < rows.length; i++) {
-          rows[i].style.display = "none";
-        }
-      } else {
-        newsExpanded = true;
-        newsToggleBtn.textContent = "Show Less";
-        for (let i = NEWS_MIN_ITEMS; i < rows.length; i++) {
-          rows[i].style.display = "";
-        }
-      }
+      return;
     }
 
-    newsContent.style.maxHeight = newsTable.offsetHeight.toString() + "px";
+    newsExpanded = !newsExpanded;
+    newsToggleBtn.textContent = newsExpanded ? "Show Less" : "Show More";
+    for (let i = NEWS_MIN_ITEMS; i < rows.length; i++) {
+      rows[i].style.display = newsExpanded ? "" : "none";
+    }
 
     if (typeof AOS !== "undefined") AOS.refresh();
   }
 
-  window.addEventListener("load", newsToggle);
+  newsToggle();
   if (newsToggleBtn) {
     newsToggleBtn.addEventListener("click", newsToggle);
   }

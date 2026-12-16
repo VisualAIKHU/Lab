@@ -21,55 +21,87 @@ nav: false
       to robust perception for autonomous vehicles.
     </p>
 
+    <!-- Area cards: click a card (or one of its tasks) to show the related works below. Data: _data/research.yml -->
     <div class="research-grid">
-
-      <!-- ─── Multimodal AI ─── -->
-      <div class="research-item" data-aos="fade-up" data-aos-delay="50">
+      {% for area in site.data.research %}
+      <div class="research-item" data-area="{{ area.id }}" role="button" tabindex="0" data-aos="fade-up" data-aos-delay="{{ forloop.index | times: 50 }}">
         <div class="item-image" style="padding:0;">
-          <img src="{{ '/assets/img/research/multimodal_dark.png' | relative_url }}" alt="Multimodal AI" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;">
+          <img src="{{ area.image | relative_url }}" alt="{{ area.title }}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;">
         </div>
         <div class="item-content">
-          <h3>Multimodal AI</h3>
+          <h3>{{ area.title }}</h3>
           <ul>
-            <li><i class="bi bi-check2-circle"></i> Image Understanding</li>
-            <li><i class="bi bi-check2-circle"></i> Video Understanding</li>
-            <li><i class="bi bi-check2-circle"></i> Audio-Visual Understanding</li>
-            <li><i class="bi bi-check2-circle"></i> Multimodal Human Understanding</li>
+            {% for task in area.tasks %}
+            <li data-task="task-{{ area.id }}-{{ forloop.index }}"><i class="bi bi-check2-circle"></i> {{ task.name }}</li>
+            {% endfor %}
           </ul>
         </div>
       </div>
-
-      <!-- ─── Agentic AI ─── -->
-      <div class="research-item" data-aos="fade-up" data-aos-delay="100">
-        <div class="item-image" style="padding:0;">
-          <img src="{{ '/assets/img/research/AgenticAI_Dark.png' | relative_url }}" alt="Agentic AI" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;">
-        </div>
-        <div class="item-content">
-          <h3>Agentic AI</h3>
-          <ul>
-            <li><i class="bi bi-check2-circle"></i> Adaptive Reasoning & Planning</li>
-            <li><i class="bi bi-check2-circle"></i> Multi-Agent Systems &amp; Tool Use</li>
-            <li><i class="bi bi-check2-circle"></i> Autonomous Task Execution &amp; Domains</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- ─── Autonomous Driving ─── -->
-      <div class="research-item" data-aos="fade-up" data-aos-delay="150">
-        <div class="item-image" style="padding:0;">
-          <img src="{{ '/assets/img/research/AutonomousDriving_dark.png' | relative_url }}" alt="Autonomous Driving" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;">
-        </div>
-        <div class="item-content">
-          <h3>Autonomous Driving</h3>
-          <ul>
-            <li><i class="bi bi-check2-circle"></i> Trajectory Prediction</li>
-            <li><i class="bi bi-check2-circle"></i> 3D Object Detection</li>
-            <li><i class="bi bi-check2-circle"></i> Pedestrian Detection</li>
-          </ul>
-        </div>
-      </div>
-
+      {% endfor %}
     </div><!-- end research-grid -->
+
+    <div class="research-panels">
+      {% for area in site.data.research %}
+      <div class="research-panel" id="area-{{ area.id }}" data-area="{{ area.id }}">
+        <h3 class="panel-title">{{ area.title }}</h3>
+        {% for task in area.tasks %}
+        <div class="research-task" id="task-{{ area.id }}-{{ forloop.index }}">
+          <h4>{{ task.name }}</h4>
+          {% if task.papers.size > 0 %}
+          <div class="research-papers">
+            {% for paper in task.papers limit: 3 %}
+            <a class="research-paper" href="{{ '/publications/' | relative_url }}#{{ paper.anchor }}">
+              <div class="paper-figure">
+                {% if paper.image != "" %}<img src="{{ paper.image | relative_url }}" alt="{{ paper.title | escape }}" loading="lazy">{% endif %}
+              </div>
+              <div class="paper-body">
+                <span class="paper-venue">{{ paper.venue }}</span>
+                <h5>{{ paper.title }}</h5>
+              </div>
+            </a>
+            {% endfor %}
+          </div>
+          {% else %}
+          <p class="research-empty">Related works will be added soon.</p>
+          {% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div><!-- end research-panels -->
 
   </div>
 </section>
+
+<script>
+(function() {
+  var cards = document.querySelectorAll('.research .research-item[data-area]');
+  var panels = document.querySelectorAll('.research .research-panel');
+  var wrap = document.querySelector('.research .research-panels');
+  if (!cards.length || !panels.length) return;
+
+  /* With JS available, show one area at a time */
+  wrap.classList.add('is-tabbed');
+
+  function show(areaId, target, scroll) {
+    cards.forEach(function(c) { c.classList.toggle('is-active', c.dataset.area === areaId); });
+    panels.forEach(function(p) { p.classList.toggle('is-active', p.dataset.area === areaId); });
+    if (scroll) {
+      var el = (target && document.getElementById(target)) || document.getElementById('area-' + areaId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  cards.forEach(function(card) {
+    card.addEventListener('click', function(e) {
+      var li = e.target.closest('li[data-task]');
+      show(card.dataset.area, li ? li.dataset.task : null, true);
+    });
+    card.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(card.dataset.area, null, true); }
+    });
+  });
+
+  show(cards[0].dataset.area, null, false);
+})();
+</script>

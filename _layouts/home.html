@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">
 </head>
 
-<body class="index-page">
+<body class="index-page{% if page.url == '/' %} has-hero{% endif %}">
 
   <!-- ======= Header ======= -->
   <header class="lab-header">

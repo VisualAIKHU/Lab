@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-1 paper (Kyu Ri Park\* and Youngmin Oh\*) is accepted to **ICASSP 2024**. Congratulations!
+1 paper is accepted to **ICASSP 2024**. Congratulations!

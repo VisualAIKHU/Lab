@@ -27,7 +27,7 @@ nav: false
       <div class="pub-year-divider"><span>2027</span></div>
       <!-- ════════════ 2027 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-geodistill-distilling-volumetric-scene-geometry-for-camera-o" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2027/2027AAAI-GeoDistill-Distilling-Volumetric-Scene-Geometry-for-Camera-Only-3D-Object-Detection.png' | relative_url }}" alt="GeoDistill: Distilling Volumetric Scene Geometry for Camera-Only 3D Object Detection" loading="lazy">
@@ -44,7 +44,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-learning-to-orchestrate-vision-foundation-models-for-multi-t" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2027/2027AAAI-Learning-to-Orchestrate-Vision-Foundation-Models-for-Multi-Task-Dense-Prediction.png' | relative_url }}" alt="Learning to Orchestrate Vision Foundation Models for Multi-Task Dense Prediction" loading="lazy">
@@ -64,7 +64,7 @@ nav: false
       <div class="pub-year-divider"><span>2026</span></div>
       <!-- ════════════ 2026 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-different-changes-require-different-reasoning-change-type-sp" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-Different-Changes-Require-Different-Reasoning-Change-Type-Specialized-Experts-for-Robust-Change-Captioning.png' | relative_url }}" alt="Different Changes Require Different Reasoning: Change-Type-Specialized Experts for Robust Change Captioning" loading="lazy">
@@ -85,7 +85,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-personadrive-controllable-trajectory-prediction-with-multi-d" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-PersonaDrive-Controllable-Trajectory-Prediction-with-Multi-Dimensional-Driving-Personas.png' | relative_url }}" alt="PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas" loading="lazy">
@@ -106,7 +106,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-online-versatile-incremental-learning-towards-class-and-doma" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026ECCV-Online-Versatile-Incremental-Learning.png' | relative_url }}" alt="Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time" loading="lazy">
@@ -126,7 +126,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-adverse-weather-removal-via-dynamic-enhancement-diffusion-wi" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2026/2026_IEEE_TIP.png' | relative_url }}" alt="Adverse Weather Removal via Dynamic Enhancement Diffusion with Weather-Adaptive Prompting" loading="lazy">
@@ -146,7 +146,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-generate-analyze-and-refine-training-free-sound-source-local" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRGenerate-Analyze-and-Refine-Training-Free-Sound-Source-via-MLLM-Meta-Reasoning.png' | relative_url }}" alt="Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning" loading="lazy">
@@ -167,7 +167,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-monosaod-monocular-3d-object-detection-with-sparsely-annotat" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRMonoSAOD-Monocular-3D-Object-Detection-with-Sparsely-Annotated-Label.png' | relative_url }}" alt="MonoSAOD: Monocular 3D Object Detection with Sparsely Annotated Label" loading="lazy">
@@ -188,7 +188,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-learning-from-oblivion-predicting-knowledge-overflowed-weigh" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag highlight">Highlight</div>
@@ -210,7 +210,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-from-adaptation-to-generalization-adaptive-visual-prompting" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026CVPRFrom-Adaptation-to-Generalization-Adaptive-Visual-Prompting-for-Medical-Image-Segmentation.png' | relative_url }}" alt="From Adaptation to Generalization: Adaptive Visual Prompting for Medical Image Segmentation" loading="lazy">
@@ -230,7 +230,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-rationale-guided-learning-for-multimodal-emotion-recognition" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026ICASSP-Rationale-Guided-Learning-for-Multimodal-Emotion-Recognition.png' | relative_url }}" alt="Rationale-Guided Learning for Multimodal Emotion Recognition" loading="lazy">
@@ -250,7 +250,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-see-rank-and-filter-important-word-aware-clip-filtering-via" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag oral">Oral</div>
@@ -273,7 +273,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-leveraging-textual-compositional-reasoning-for-robust-change" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAILeveraging-Textual-Compositional-Reasoning-for-Robust-Change-Captioning.png' | relative_url }}" alt="Leveraging Textual Compositional Reasoning for Robust Change Captioning" loading="lazy">
@@ -294,7 +294,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-task-prototype-based-knowledge-retrieval-for-multi-task-lear" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAITask-Prototype-Based-Knowledge-Retrieval-for-Multi-Task-Learning-from-Partially-Annotated-Data.png' | relative_url }}" alt="Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data" loading="lazy">
@@ -314,7 +314,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-do-we-need-perfect-data-leveraging-noise-for-domain-generali" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026AAAIDo-We-Need-Perfect-Data-Leveraging-Noise-for-Domain-Generalized-Segmentation.png' | relative_url }}" alt="Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation" loading="lazy">
@@ -334,7 +334,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-unsupervised-domain-adaptation-for-medical-image-segmentatio" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -358,7 +358,7 @@ nav: false
       <div class="pub-year-divider"><span>2025</span></div>
       <!-- ════════════ 2025 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-object-aware-sound-source-localization-via-audio-visual-scen" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025CVPRObject-aware-Sound-Source-Localization-via-Audio-Visual-Scene-Understanding.png' | relative_url }}" alt="Object-aware Sound Source Localization via Audio-Visual Scene Understanding" loading="lazy">
@@ -378,7 +378,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-multispectral-pedestrian-detection-with-sparsely-annotated-l" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025AAAIMultispectral-Pedestrian-Detection-with-Sparsely-Annotated-Label.png' | relative_url }}" alt="Multispectral Pedestrian Detection with Sparsely Annotated Label" loading="lazy">
@@ -399,7 +399,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-watch-video-catch-keyword-context-aware-keyword-attention-fo" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025AAAIWatch-Video-Catch-Keyword-Context-aware-Keyword-Attention-for-Moment-Retrieval-and-Highlight-Detection.png' | relative_url }}" alt="Watch Video, Catch Keyword: Context-aware Keyword Attention for Moment Retrieval and Highlight Detection" loading="lazy">
@@ -420,7 +420,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-ssmpd-semi-supervised-learning-for-multispectral-pedestrian" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2026/2026TMMSSMPD-Semi-Supervised-Learning-for-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="SSMPD: Semi-Supervised Learning for Multispectral Pedestrian Detection" loading="lazy">
@@ -440,7 +440,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-enabling-visual-object-detection-with-object-sounds-via-visu" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025TNNLSEnabling-Visual-Object-Detection-with-Object-Sounds-via-Visual-Modality-Recalling-Memory.png' | relative_url }}" alt="Enabling Visual Object Detection with Object Sounds via Visual Modality Recalling Memory" loading="lazy">
@@ -460,7 +460,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-spatial-mask-based-adaptive-robust-training-for-video-object" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2025/2025TCSVTSpatial-Mask-based-Adaptive-Robust-Training-for-Video-Object-Segmentation-with-Noisy-Labels.png' | relative_url }}" alt="Spatial Mask-based Adaptive Robust Training for Video Object Segmentation with Noisy Labels" loading="lazy">
@@ -480,7 +480,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-unified-link-prediction-modeling-for-enhanced-knowledge-grap" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -505,7 +505,7 @@ nav: false
 
       <!-- ════════════ 2025 DOMESTIC ════════════ -->
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-moment-retrieval-and-highlight-detection-framework-via-seman" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Moment-Retrieval-and-Highlight-Detection-Framework-via-Semantic-Alignment-of-Phrases.png' | relative_url }}" alt="Moment Retrieval and Highlight Detection Framework via Semantic Alignment of Phrases" loading="lazy">
@@ -525,7 +525,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-grounded-videoqa-via-optimal-transport-based-fine-grained" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Grounded-VideoQA-via-Optimal-Transport-based-Fine-Grained.png' | relative_url }}" alt="Grounded VideoQA via Optimal Transport-based Fine-Grained" loading="lazy">
@@ -545,7 +545,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-vision-language-model-based-approach-for-change-captioning" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025군사기술Vision-Language-Model-Based-Approach-for-Change-Captioning.png' | relative_url }}" alt="Vision Language Model Based Approach for Change Captioning" loading="lazy">
@@ -565,7 +565,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-mixed-sound-source-localization-via-audio-visual-information" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025Mixed-Sound-Source-Localization-via-Audio-Visual-Information-Fusion.png' | relative_url }}" alt="Mixed Sound Source Localization via Audio-Visual Information Fusion" loading="lazy">
@@ -585,7 +585,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-video-moment-retrieval-and-highlight-detection-via-effective" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Video-Moment-Retrieval-and-Highlight-Detection-via-Effective-Fusion-of-Captions-Generated-by-Vision-Language-Models.png' | relative_url }}" alt="Video Moment Retrieval and Highlight Detection via Effective Fusion of Captions Generated by Vision-Language Models" loading="lazy">
@@ -605,7 +605,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-the-necessity-of-training-strategies-for-monocular-3d-object" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공The-Necessity-of-Training-Strategies-for-Monocular-3D-Object-Detection-under-Adverse-Weather-Conditions.png' | relative_url }}" alt="The Necessity of Training Strategies for Monocular 3D Object Detection under Adverse Weather Conditions" loading="lazy">
@@ -625,7 +625,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-a-semi-supervised-learning-framework-for-rain-robust-multisp" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공A-Semi-Supervised-Learning-Framework-for-Rain-Robust-Multispectral-Pedestrian-Detection-with-Limited-Labels.png' | relative_url }}" alt="A Semi-Supervised Learning Framework for Rain-Robust Multispectral Pedestrian Detection with Limited Labels" loading="lazy">
@@ -645,7 +645,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-performance-evaluation-and-analysis-of-visual-information-re" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Performance-Evaluation-and-Analysis-of-Visual-Information-Removal-in-Dense-Video-Captioning.png' | relative_url }}" alt="Performance Evaluation and Analysis of Visual Information Removal in Dense Video Captioning" loading="lazy">
@@ -665,7 +665,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-siamese-network-based-knowledge-distillation-method-for-doma" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Siamease-Network-Based-Knowledge-Distillation-Method-for-Domain-Robust-Visual-Question-Answering.png' | relative_url }}" alt="Siamese Network-Based Knowledge Distillation Method for Domain-Robust Visual Question Answering" loading="lazy">
@@ -685,7 +685,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-moment-retrieval-and-highlight-detection-via-keyword-extract" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공Moment-Retrieval-and-Highlight-Detection-via-Keyword-Extraction-from-Natural-Language.png' | relative_url }}" alt="Moment Retrieval and Highlight Detection via Keyword Extraction from Natural Language" loading="lazy">
@@ -705,7 +705,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-a-real-time-free-viewpoint-videos-streaming-model-robust-to" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025방미공A-Real-time-Free-Viewpoint-Videos-Streaming-Model-Robust-to-Fast-Moving-Objects.png' | relative_url }}" alt="A Real-time Free-Viewpoint Videos Streaming Model Robust to Fast-Moving Objects" loading="lazy">
@@ -725,7 +725,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-hierarchical-semantic-prompt-design-for-robust-open-vocabula" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2025/2025정보과학회논문지Hierarchical-Semantic-Prompt-Design-for-Robust-Open-Vocabulary-Object-Detection.png' | relative_url }}" alt="Hierarchical Semantic Prompt Design for Robust Open-Vocabulary Object Detection" loading="lazy">
@@ -749,7 +749,7 @@ nav: false
       <div class="pub-year-divider"><span>2024</span></div>
       <!-- ════════════ 2024 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-learning-trimodal-relation-for-audio-visual-question-answeri" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ECCVLearning-Trimodal-Relation-for-Audio-Visual-Question-Answering-with-Missing-Modality.png' | relative_url }}" alt="Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality" loading="lazy">
@@ -769,7 +769,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-monowad-weather-adaptive-diffusion-model-for-robust-monocula" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ECCVMonoWAD-Weather-Adaptive-Diffusion-Model-for-Robust-Monocular-3D-Object-Detection.png' | relative_url }}" alt="MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection" loading="lazy">
@@ -789,7 +789,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-model-agnostic-dataset-condensation-by-heterogeneous" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag oral">Oral</div>
@@ -810,7 +810,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-learning-to-visually-localize-sound-sources-from-mixtures-wi" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024CVPRLearning-to-Visually-Localize-Sound-Sources-from-Mixtures-without-Prior-Source-Knowledge.png' | relative_url }}" alt="Learning to Visually Localize Sound Sources from Mixtures without Prior Source Knowledge" loading="lazy">
@@ -830,7 +830,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-enhancing-audio-visual-question-answering-with-missing-modal" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024ICASSPEnhancing-Audio-Visual-Question-Answering-with-Missing-Modality-via-Trans-Modal-Associative-Learning.png' | relative_url }}" alt="Enhancing Audio-Visual Question Answering with Missing Modality via Trans-Modal Associative Learning" loading="lazy">
@@ -850,7 +850,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-robust-airway-generation-labeling-with-airway-segmentation-f" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2024/2024IEEERobust-Airway-Generation-Labeling-with-Airway-Segmentation-for-Reliable-Airway-Assessment.png' | relative_url }}" alt="Robust Airway Generation Labeling with Airway Segmentation for Reliable Airway Assessment" loading="lazy">
@@ -872,7 +872,7 @@ nav: false
 
       <!-- ════════════ 2024 DOMESTIC ════════════ -->
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-video-moment-retrieval-and-highlight-detection-using-caption" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024KSCVideo-Moment-Retrieval-and-Highlight-Detection-Using-Captions-Generated-by-Multimodal-Large-Language-Models.png' | relative_url }}" alt="Video Moment Retrieval and Highlight Detection Using Captions Generated by Multimodal Large Language Models" loading="lazy">
@@ -892,7 +892,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-study-for-automatic-pedestrian-data-augmented-learning-techn" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024KCCStudy-For-Automatic-Pedestrian-Data-Augmented-Learning-Technique-For-Robust-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="Study For Automatic Pedestrian Data Augmented Learning Technique For Robust Multispectral Pedestrian Detection" loading="lazy">
@@ -912,7 +912,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-robust-video-moment-retrieval-and-highlight-detection-with-u" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024KCCRobust-Video-Moment-Retrieval-and-Highlight-Detection-with-Using-Large-Vision-Language-Model.png' | relative_url }}" alt="Robust Video Moment Retrieval and Highlight Detection with Using Large Vision-Language Model" loading="lazy">
@@ -932,7 +932,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-robust-3d-object-detection-using-2d-based-object-detection-i" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024Robust-3D-Object-Detection-Using-2D-Based-Object-Detection-Information-and-Symmetry-Knowledge.png' | relative_url }}" alt="Robust 3D Object Detection Using 2D-Based Object Detection Information and Symmetry Knowledge" loading="lazy">
@@ -952,7 +952,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-efficient-sampling-method-for-repetitive-data-for-label-data" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024방미공Efficient-Sampling-Method-for-Repetitive-Data-for-Label-Data-Selection-In-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="Efficient Sampling Method for Repetitive Data for Label Data Selection In Multispectral Pedestrian Detection" loading="lazy">
@@ -972,7 +972,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-effective-change-captioning-via-feature-map-restoration-in-n" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024방미공Effective-Change-Captioning-via-Feature-Map-Restoration-in-Noisy-Environments.png' | relative_url }}" alt="Effective Change Captioning via Feature Map Restoration in Noisy Environments" loading="lazy">
@@ -992,7 +992,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-handling-missing-modality-using-multimodal-relational-knowle" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2024/2024Handling-Missing-Modality-Using-Multimodal-Relational-Knowledge.png' | relative_url }}" alt="Handling Missing Modality Using Multimodal Relational Knowledge" loading="lazy">
@@ -1016,7 +1016,7 @@ nav: false
       <div class="pub-year-divider"><span>2023</span></div>
       <!-- ════════════ 2023 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-audio-visual-spatial-integration-and-recursive-attention-for" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ACMMAudio-Visual-Spatial-Integration-and-Recursive-Attention-for-Robust-Sound-Source-Localization.png' | relative_url }}" alt="Audio-Visual Spatial Integration and Recursive Attention for Robust Sound Source Localization" loading="lazy">
@@ -1036,7 +1036,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-online-class-incremental-learning-on-stochastic-blurry-task" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICCVOnline-Class-Incremental-Learning-on-Stochastic-Blurry-Task-Boundary-via-Mask-and-Visual-Prompt-Tuning.png' | relative_url }}" alt="Online Class Incremental Learning on Stochastic Blurry Task Boundary via Mask and Visual Prompt Tuning" loading="lazy">
@@ -1056,7 +1056,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-stereoscopic-vision-recalling-memory-for-monocular-3d-object" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023SCIEStereoscopic-Vision-Recalling-Memory-for-Monocular-3D-Object-Detection.png' | relative_url }}" alt="Stereoscopic Vision Recalling Memory for Monocular 3D Object Detection" loading="lazy">
@@ -1076,7 +1076,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-robust-multispectral-pedestrian-detection-via-spectral-posit" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICIPRobust-Multispectral-Pedestrian-Detection-Via-Spectral-Position-Free-Feature-Mapping.png' | relative_url }}" alt="Robust Multispectral Pedestrian Detection Via Spectral Position-Free Feature Mapping" loading="lazy">
@@ -1096,7 +1096,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-robust-audio-based-vehicle-detection-via-importance" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICASSPTowards-Robust-Audio-Based-Vehicle-Detection-via-Importance-Aware-Audio-Visual-Learning.png' | relative_url }}" alt="Towards Robust Audio-Based Vehicle Detection via Importance-Aware Audio-Visual Learning" loading="lazy">
@@ -1116,7 +1116,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-similarity-relation-preserving-cross-modal-learning-for-mult" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
                         <img src="{{ '/assets/img/publication/2023/2023ICAASSPSimilarity-Relation-Preserving-Cross-Modal-Learning-for-Multispectral-Pedestrian-Detection-Against-Adversarial-Attacks.png' | relative_url }}" alt="Similarity Relation Preserving Cross-Modal Learning for Multispectral Pedestrian Detection Against Adversarial Attacks" loading="lazy">
@@ -1138,7 +1138,7 @@ nav: false
 
       <!-- ════════════ 2023 DOMESTIC ════════════ -->
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-multimodal-deep-learning-for-korean-fake-news-detection" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2023/2023KSCMultimodal-Deap-Learning-for-Korean-Fake-News-Detection.png' | relative_url }}" alt="Multimodal Deep Learning for Korean Fake News Detection" loading="lazy">
@@ -1158,7 +1158,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-multimodal-pedestrian-detection-using-attention-and-multi-mo" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2023/2023KSCMultimodal-Pedestrian-Detection-Using-Attention-and-Multi-Modal-Guide.png' | relative_url }}" alt="Multimodal Pedestrian Detection Using Attention and Multi Modal Guide" loading="lazy">
@@ -1178,7 +1178,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-single-modal-pedestrian-detection-leveraging-multimodal-know" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2023/2023Single-Modal-Pedestrian-Detection-Leveraging-Multimodal-Knowledge-for-Blackout-Situations.png' | relative_url }}" alt="Single-Modal Pedestrian Detection Leveraging Multimodal Knowledge for Blackout Situations" loading="lazy">
@@ -1198,7 +1198,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-effective-3d-object-detection-using-2d-object-detection-info" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag award">Best Paper</div>
@@ -1220,7 +1220,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-enhancing-multi-modal-audio-visual-qa-model-performance-via" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2023/2023방미공Enhancing-Multi-Modal-Audio-Visual-QA-Model-Performance-via-Single-Modal-Feature-Maps-with-Added-Noise-input.png' | relative_url }}" alt="Enhancing Multi-Modal Audio-Visual QA Model Performance via Single Modal Feature Maps with Added Noise Input" loading="lazy">
@@ -1244,7 +1244,7 @@ nav: false
       <div class="pub-year-divider"><span>2022</span></div>
       <!-- ════════════ 2022 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-versatile-pedestrian-detector-with-multisensory-matc" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="tag oral">Oral</div>
@@ -1266,7 +1266,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-uncertainty-guided-cross-modal-learning-for-robust-multispec" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2022/2022TCSVTUncertainty-Guided-Cross-Modal-Learning-for-Robust-Multispectral-Pedestrian-Detection.png' | relative_url }}" alt="Uncertainty-Guided Cross-Modal Learning for Robust Multispectral Pedestrian Detection" loading="lazy">
@@ -1286,7 +1286,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-robust-thermal-infrared-pedestrian-detection-by-associating" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2022/2022ICASSPRobust-Thermal-Infrared-Pedestrian-Detection-by-Associating-Visible-Pedestrian-Knowledge.png' | relative_url }}" alt="Robust Thermal Infrared Pedestrian Detection by Associating Visible Pedestrian Knowledge" loading="lazy">
@@ -1308,7 +1308,7 @@ nav: false
 
       <!-- ════════════ 2022 DOMESTIC ════════════ -->
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-automatic-notification-of-dangerous-situations-in-blind-spot" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2022/2022방미공Automatic-Notification-of-Dangerous-Situations-in-Blind-Spots-via-Image-based-Pedestrian-Detection-using-Deep-Learning.png' | relative_url }}" alt="Automatic Notification of Dangerous Situations in Blind Spots via Image-based Pedestrian Detection using Deep Learning" loading="lazy">
@@ -1331,7 +1331,7 @@ nav: false
       <div class="pub-year-divider"><span>2021</span></div>
       <!-- ════════════ 2021 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-robust-small-scale-pedestrian-detection-with-cued-recall-via" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2021/2021ICCVRobust-Small-scale-Pedestrian-Detection-with-Cued-Recall-via-Memory-Learning.png' | relative_url }}" alt="Robust Small-scale Pedestrian Detection with Cued Recall via Memory Learning" loading="lazy">
@@ -1351,7 +1351,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-cua-loss-class-uncertainty-aware-gradient-modulation-for-rob" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2021/2021SCIECUA-Loss-Class-Uncertainty-Aware-Gradient-Modulation-for-Robust-Object-Detection.png' | relative_url }}" alt="CUA Loss: Class Uncertainty-Aware Gradient Modulation for Robust Object Detection" loading="lazy">
@@ -1371,7 +1371,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-robust-training-of-multi-sensor-data-fusion-network" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2021/2021ICASSPTowards-Robust-Training-of-Multi-Sensor-Data-Fusion-Network-Against-Adversarial-Examples-in-Semantic-Segmentation.png' | relative_url }}" alt="Towards Robust Training of Multi-Sensor Data Fusion Network Against Adversarial Examples in Semantic Segmentation" loading="lazy">
@@ -1395,7 +1395,7 @@ nav: false
       <div class="pub-year-divider"><span>2020</span></div>
       <!-- ════════════ 2020 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-saca-net-cybersickness-assessment-of-individual-viewers-for" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ECCVSACA-Net-Cybersickness-Assessment-of-Individual-Viewers-for-VR-Content-via-Graph-based-Symptom-Relation-Embedding.png' | relative_url }}" alt="SACA Net: Cybersickness Assessment of Individual Viewers for VR Content via Graph-based Symptom Relation Embedding" loading="lazy">
@@ -1415,7 +1415,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-structure-boundary-preserving-segmentation-for-medical-image" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020CVPRStructure-Boundary-Preserving-Segmentation-for-Medical-Image-with-Ambiguous-Boundary.png' | relative_url }}" alt="Structure Boundary Preserving Segmentation for Medical Image with Ambiguous Boundary" loading="lazy">
@@ -1435,7 +1435,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-journal" data-aos="fade-up">
+      <div class="publication-item filter-intl-journal" id="pub-bbc-net-bounding-box-critic-network-for-occlusion-robust-obj" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020SCIEBBC-Net-Bounding-Box-Critic-Network-for-Occlusion-Robust-Object-Detection.png' | relative_url }}" alt="BBC Net: Bounding-Box Critic Network for Occlusion-Robust Object Detection" loading="lazy">
@@ -1455,7 +1455,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-high-performance-object-detection-task-specific-desi" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ICASSPITowards-High-Performance-Object-Detection-Task-Specific-Design-Considering-Classification-and-Localization-Separation.png' | relative_url }}" alt="Towards High-Performance Object Detection: Task-Specific Design Considering Classification and Localization Separation" loading="lazy">
@@ -1475,7 +1475,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-towards-human-like-interpretable-object-detection-via-spatia" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ICIPTowards-Human-Like-Interpretable-Object-Detection-via-Spatial-Relation-Encoding.png' | relative_url }}" alt="Towards Human-Like Interpretable Object Detection via Spatial Relation Encoding" loading="lazy">
@@ -1495,7 +1495,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-class-incremental-learning-with-task-selection" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ICIPClass-Incremental-Learning-with-Task-Selection.png' | relative_url }}" alt="Class Incremental Learning with Task-Selection" loading="lazy">
@@ -1515,7 +1515,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-comprehensive-facial-expression-synthesis-using-human-interp" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ICIPComprehensive-Facial-Expression-Synthesis-using-Human-Interpretable-Language.png' | relative_url }}" alt="Comprehensive Facial Expression Synthesis using Human-Interpretable Language" loading="lazy">
@@ -1535,7 +1535,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-fake-video-detection-with-certainty-based-attention-network" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2020/2020ICIPFake-Video-Detection-With-Certainty-Based-Attention-Network.png' | relative_url }}" alt="Fake Video Detection With Certainty-Based Attention Network" loading="lazy">
@@ -1559,7 +1559,7 @@ nav: false
       <div class="pub-year-divider"><span>2019</span></div>
       <!-- ════════════ 2019 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-attentive-layer-separation-for-object-classification-and-obj" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2019/2019ICIPAttentive-Layer-Separation-for-Object-Classification-and-Object-Localization-in-Object-Detection.png' | relative_url }}" alt="Attentive Layer Separation for Object Classification and Object Localization in Object Detection" loading="lazy">
@@ -1583,7 +1583,7 @@ nav: false
       <div class="pub-year-divider"><span>2018</span></div>
       <!-- ════════════ 2018 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-object-bounding-box-critic-networks-for-occlusion-robust-obj" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <img src="{{ '/assets/img/publication/2018/2018ICIPObject-Bounding-Box-Critic-Networks-for-Occlusion-Robust-Object-Detection-in-Road-Scene.png' | relative_url }}" alt="Object Bounding-Box-Critic Networks for Occlusion Robust Object Detection in Road Scene" loading="lazy">
@@ -1607,7 +1607,7 @@ nav: false
       <div class="pub-year-divider"><span>2017</span></div>
       <!-- ════════════ 2017 INTERNATIONAL ════════════ -->
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-robust-and-real-time-visual-tracking-with-triplet-convolutio" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -1630,7 +1630,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-intl-conf" data-aos="fade-up">
+      <div class="publication-item filter-intl-conf" id="pub-iterative-deep-convolutional-encoder-decoder-network-for-med" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -1653,7 +1653,7 @@ nav: false
         </div>
       </div>
 
-      <div class="publication-item filter-domestic" data-aos="fade-up">
+      <div class="publication-item filter-domestic" id="pub-object-tracking-based-on-weight-sharing-cnn-structure-accord" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
             <div class="pub-placeholder">
@@ -1760,5 +1760,20 @@ nav: false
       });
     });
   });
+
+  /* Deep link: /publications/#pub-... switches to that paper's category, scrolls to it and highlights it */
+  function showTarget() {
+    var id = decodeURIComponent(window.location.hash.slice(1));
+    var target = id ? document.getElementById(id) : null;
+    if (!target || !target.classList.contains('publication-item')) return;
+    filters.forEach(function(btn) {
+      if (target.classList.contains(btn.getAttribute('data-filter').replace('.', ''))) btn.click();
+    });
+    items.forEach(function(item) { item.classList.remove('is-target'); });
+    target.classList.add('is-target', 'aos-animate');
+    setTimeout(function() { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 150);
+  }
+  window.addEventListener('load', showTarget);
+  window.addEventListener('hashchange', showTarget);
 })();
 </script>

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-1 paper (with amilab@KHU) is accepted to **IEEE TCSVT** (JCR: 5.5%, IF: 8.3). Congratulations!
+1 paper is accepted to **IEEE TCSVT** (JCR: 5.5%, IF: 8.3). Congratulations!

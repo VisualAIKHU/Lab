@@ -1,0 +1,62 @@
+# Slides for the "Recent Publications" carousel on the home page (newest first).
+# Keep in sync with _pages/publications.md when new papers are added.
+- title: "GeoDistill: Distilling Volumetric Scene Geometry for Camera-Only 3D Object Detection"
+  venue: "AAAI 2027"
+  image: "/assets/img/publication/2027/2027AAAI-GeoDistill-Distilling-Volumetric-Scene-Geometry-for-Camera-Only-3D-Object-Detection.png"
+  tags: ["3D Object Detection", "Knowledge Distillation"]
+- title: "Learning to Orchestrate Vision Foundation Models for Multi-Task Dense Prediction"
+  venue: "AAAI 2027"
+  image: "/assets/img/publication/2027/2027AAAI-Learning-to-Orchestrate-Vision-Foundation-Models-for-Multi-Task-Dense-Prediction.png"
+  tags: ["Multi-Task Learning", "Vision Foundation Model"]
+- title: "Different Changes Require Different Reasoning: Change-Type-Specialized Experts for Robust Change Captioning"
+  venue: "ECCV 2026"
+  image: "/assets/img/publication/2026/2026ECCV-Different-Changes-Require-Different-Reasoning-Change-Type-Specialized-Experts-for-Robust-Change-Captioning.png"
+  tags: ["Change Captioning", "Vision-Language", "Mixture of Experts"]
+- title: "PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas"
+  venue: "ECCV 2026"
+  image: "/assets/img/publication/2026/2026ECCV-PersonaDrive-Controllable-Trajectory-Prediction-with-Multi-Dimensional-Driving-Personas.png"
+  tags: ["Autonomous Driving", "Trajectory Prediction", "Controllable Generation"]
+- title: "Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time"
+  venue: "ECCV 2026"
+  image: "/assets/img/publication/2026/2026ECCV-Online-Versatile-Incremental-Learning.png"
+  tags: ["Continual Learning", "Online Learning", "Domain Adaptation"]
+- title: "Adverse Weather Removal via Dynamic Enhancement Diffusion with Weather-Adaptive Prompting"
+  venue: "IEEE TIP 2026"
+  image: "/assets/img/publication/2026/2026_IEEE_TIP.png"
+  tags: ["Image Restoration", "Adverse Weather", "Diffusion Model"]
+- title: "Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning"
+  venue: "CVPR 2026"
+  image: "/assets/img/publication/2026/2026CVPRGenerate-Analyze-and-Refine-Training-Free-Sound-Source-via-MLLM-Meta-Reasoning.png"
+  tags: ["Sound Source Localization", "Audio-Visual Understanding", "MLLM"]
+- title: "MonoSAOD: Monocular 3D Object Detection with Sparsely Annotated Label"
+  venue: "CVPR 2026"
+  image: "/assets/img/publication/2026/2026CVPRMonoSAOD-Monocular-3D-Object-Detection-with-Sparsely-Annotated-Label.png"
+  tags: ["Monocular 3D Object Detection", "Sparse Annotation", "Autonomous Driving"]
+- title: "Learning from Oblivion: Predicting Knowledge-Overflowed Weights via Retrodiction of Forgetting"
+  venue: "CVPR 2026"
+  image: "/assets/img/publication/2026/2026CVPRLearning-from-Oblivion-Predicting-Knowledge-Overflowed-Weights-via-Retrodiction-of-Forgetting.png"
+  tags: ["Weight Prediction", "Knowledge Transfer", "Forgetting"]
+- title: "From Adaptation to Generalization: Adaptive Visual Prompting for Medical Image Segmentation"
+  venue: "CVPR Findings 2026"
+  image: "/assets/img/publication/2026/2026CVPRFrom-Adaptation-to-Generalization-Adaptive-Visual-Prompting-for-Medical-Image-Segmentation.png"
+  tags: ["Medical Image Segmentation", "Visual Prompting", "Domain Generalization"]
+- title: "Rationale-Guided Learning for Multimodal Emotion Recognition"
+  venue: "ICASSP 2026"
+  image: "/assets/img/publication/2026/2026ICASSP-Rationale-Guided-Learning-for-Multimodal-Emotion-Recognition.png"
+  tags: ["Multimodal Emotion Recognition", "Rationale-Guided Learning", "Multimodal Human Understanding"]
+- title: "See, Rank, and Filter: Important Word-Aware Clip Filtering via Scene Understanding for Moment Retrieval and Highlight Detection"
+  venue: "AAAI 2026"
+  image: "/assets/img/publication/2026/2026AAAISee-Rank-and-Filter-Important-Word-Aware-Clip-Filtering-via-Scene-Understanding-for-Moment-Retrieval-and-Highlight-Detection.png"
+  tags: ["Moment Retrieval", "Highlight Detection", "Video Understanding"]
+- title: "Leveraging Textual Compositional Reasoning for Robust Change Captioning"
+  venue: "AAAI 2026"
+  image: "/assets/img/publication/2026/2026AAAILeveraging-Textual-Compositional-Reasoning-for-Robust-Change-Captioning.png"
+  tags: ["Change Captioning", "Compositional Reasoning", "Vision-Language"]
+- title: "Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data"
+  venue: "AAAI 2026"
+  image: "/assets/img/publication/2026/2026AAAITask-Prototype-Based-Knowledge-Retrieval-for-Multi-Task-Learning-from-Partially-Annotated-Data.png"
+  tags: ["Multi-Task Learning", "Partial Annotation", "Knowledge Retrieval"]
+- title: "Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation"
+  venue: "AAAI 2026"
+  image: "/assets/img/publication/2026/2026AAAIDo-We-Need-Perfect-Data-Leveraging-Noise-for-Domain-Generalized-Segmentation.png"
+  tags: ["Domain Generalization", "Semantic Segmentation", "Noisy Data"]
