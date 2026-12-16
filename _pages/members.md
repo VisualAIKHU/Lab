@@ -123,7 +123,7 @@ scroll_animations: true
 
       <div class="team-member" data-aos="fade-up" data-aos-delay="50">
         <div class="member-image">
-          <img src="{{ '/assets/img/team/Kanghyun%20Lee.jpg' | relative_url }}" alt="Kanghyun Lee">
+          <a href="https://totokangto.github.io/" target="_blank" rel="noopener"><img src="{{ '/assets/img/team/Kanghyun%20Lee.jpg' | relative_url }}" alt="Kanghyun Lee"></a>
         </div>
         <div class="member-content">
           <h3><a href="https://totokangto.github.io/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Kanghyun Lee</a></h3>
