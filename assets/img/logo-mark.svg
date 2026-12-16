@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="240 48 620 620" role="img" aria-label="Visual AI Lab">
+<path fill="#6E241A" d="M512 58 C400 62 264 130 261 272 C259 372 310 430 350 520 C366 560 366 615 361 646 C360 656 368 660 386 660 C404 660 412 656 412 646 C414 598 406 540 386 500 C342 420 290 362 286 272 C283 152 400 82 512 67 Z"/>
+<path fill="#6E241A" d="M520 96 C535 70 570 56 606 58 C680 62 750 100 782 170 C800 215 808 280 804 335 C803 350 806 362 814 378 C824 398 834 416 840 432 C842 440 836 446 824 450 C816 452 812 456 816 464 C820 472 820 478 812 482 C806 486 806 492 812 498 C816 504 812 510 806 512 C800 516 800 522 802 530 C806 550 798 572 788 592 C776 618 754 634 728 630 C690 624 640 596 598 556 C556 516 524 462 516 420 C506 330 500 200 506 140 C508 120 512 106 520 96 Z"/>
+<g stroke="#6E241A" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M382 192 H428 L468 268"/>
+<path d="M357 272 H520"/>
+<path d="M340 340 H408 L470 392 H520"/>
+<path d="M416 478 H448 C470 470 484 440 486 396"/>
+</g>
+<g fill="#6E241A"><circle cx="382" cy="192" r="19"/><circle cx="357" cy="272" r="19"/><circle cx="340" cy="340" r="19"/><circle cx="416" cy="478" r="19"/></g>
+<g stroke="#FFFFFF" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M506 272 H534 L578 206 H694"/>
+<path d="M534 276 L612 322 H720"/>
+<path d="M506 398 H740"/>
+<path d="M602 400 L652 486 H720"/>
+</g>
+<g fill="#FFFFFF"><circle cx="694" cy="204" r="20"/><circle cx="720" cy="322" r="20"/><circle cx="740" cy="399" r="20"/><circle cx="720" cy="487" r="20"/></g>
+</svg>
