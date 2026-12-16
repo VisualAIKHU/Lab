@@ -64,7 +64,7 @@ nav: false
         <div class="member-content">
           <h3><a href="https://sonny997.github.io/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">MinSoo Kim</a></h3>
           <span class="member-role">Int. M.S./Ph.D. Student</span>
-          <p class="member-research">Multimodal Learning<br>Video Question Grounding</p>
+          <p class="member-research">Multimodal Learning<br>Video Understanding<br>Egocentric Video Understanding</p>
           <p class="member-email"><a href="mailto:raser0405@khu.ac.kr">raser0405@khu.ac.kr</a></p>
         </div>
       </div>
