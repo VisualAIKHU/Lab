@@ -2623,7 +2623,23 @@ img { max-width: 100%; }
   transform: scale(1.06);
   transition: opacity 0.35s ease, transform 0.35s ease;
   pointer-events: none;
+  background: #000;
 }
 
-[data-theme="dark"] .team-member.has-egg { cursor: pointer; }
+/* Invisible click target placed per card via --egg-x/y/w/h; only active in dark mode */
+.team-member .member-image .egg-hotspot {
+  display: none;
+  position: absolute;
+  left: var(--egg-x, 0);
+  top: var(--egg-y, 0);
+  width: var(--egg-w, 0);
+  height: var(--egg-h, 0);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+
+[data-theme="dark"] .team-member.has-egg .egg-hotspot { display: block; }
 [data-theme="dark"] .team-member.has-egg.egg-on .member-egg { opacity: 1; transform: none; }
