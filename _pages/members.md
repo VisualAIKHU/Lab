@@ -84,7 +84,7 @@ nav: false
       <div class="team-member has-egg" data-aos="fade-up" data-aos-delay="100">
         <div class="member-image">
           <img src="{{ '/assets/img/team/Chan%20Lee.jpg' | relative_url }}" alt="Chan Lee">
-          <img src="{{ '/assets/img/team/dark_chan_black.webp' | relative_url }}" alt="" class="member-egg" loading="lazy">
+          <img src="{{ '/assets/img/team/Chan%20Lee2.webp' | relative_url }}" alt="" class="member-egg" loading="lazy">
         </div>
         <div class="member-content">
           <h3>Chan Lee</h3>
