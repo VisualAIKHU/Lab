@@ -125,9 +125,9 @@ nav: false
           <img src="{{ '/assets/img/team/Kanghyun%20Lee.jpg' | relative_url }}" alt="Kanghyun Lee">
         </div>
         <div class="member-content">
-          <h3>Kanghyun Lee</h3>
+          <h3><a href="https://totokangto.github.io/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Kanghyun Lee</a></h3>
           <span class="member-role">M.S. Student</span>
-          <p class="member-research">Multimodal Learning<br>3D Reconstruction</p>
+          <p class="member-research">E2E Autonomous Driving<br>3D Reconstruction<br>Multi-task Learning</p>
           <p class="member-email"><a href="mailto:khlee01@khu.ac.kr">khlee01@khu.ac.kr</a></p>
         </div>
       </div>

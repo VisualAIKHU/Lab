@@ -872,6 +872,28 @@ nav: false
 
       <!-- ════════════ 2024 DOMESTIC ════════════ -->
 
+      <div class="publication-item filter-domestic" id="pub-codebook-nerf-codebook-based-nerf-resolution-improvement" data-aos="fade-up">
+        <div class="publication-card">
+          <div class="card-image">
+            <div class="tag award">Best Paper</div>
+            <img src="{{ '/assets/img/publication/2024/2024KSCCodebook-NeRF-Codebook-Based-NeRF-Resolution-Improvement.png' | relative_url }}" alt="Codebook-NeRF: Codebook-Based NeRF Resolution Improvement" loading="lazy">
+          </div>
+          <div class="card-content">
+            <div class="meta">
+              <span class="category">Domestic Conference</span>
+              <span class="year" title="Korea Software Congress (KSC), 2024">KSC 2024</span>
+            </div>
+            <h3>Codebook-NeRF: Codebook-Based NeRF Resolution Improvement</h3>
+            <p class="author"><b>Kanghyun Lee</b><sup>*</sup>, Seongjun Choi<sup>*</sup>, <b>Jung Uk Kim</b><sup>†</sup></p>
+            <div class="tags"><span>#NeRF</span><span>#Super-Resolution</span><span>#3D Reconstruction</span></div>
+            <div class="link">
+              <a class="btn btn-outline btn-sm" target="_blank" href="https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE12042216&width=1920"><i class="bi bi-file-earmark-pdf-fill"></i> Paper</a>
+              <span class="badge-award">Best Paper</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="publication-item filter-domestic" id="pub-video-moment-retrieval-and-highlight-detection-using-caption" data-aos="fade-up">
         <div class="publication-card">
           <div class="card-image">
